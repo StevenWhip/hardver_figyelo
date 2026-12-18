@@ -1,0 +1,279 @@
+{
+ "fetchedAt": "2026-12-18T09:33:03Z",
+ "lists": {
+  "alaplap": {
+   "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
+   "scanned": 96,
+   "expected": 96,
+   "items": [
+    {
+     "id": "7839626",
+     "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
+     "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
+     "price": 30000,
+     "priceText": "30 000 Ft",
+     "seller": "bazsa102381",
+     "rating": "+795",
+     "location": "Kiskunfélegyháza",
+     "posted": "2026-12-18T09:38",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7828631",
+     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
+     "title": "AM4-es alaplapok 12.15",
+     "price": 19800,
+     "priceText": "19 800 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+144",
+     "location": "IV. kerület",
+     "posted": "2026-12-18T08:00",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Asrock A520M-ITX/AC 35900 ft"
+     ]
+    },
+    {
+     "id": "7840924",
+     "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
+     "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
+     "price": 39000,
+     "priceText": "39 000 Ft",
+     "seller": "TechDeFib",
+     "rating": "+79",
+     "location": "Kecskemét",
+     "posted": "2026-12-16",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    }
+   ],
+   "droppedBundles": [
+    "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
+    "elado hibás asus alaplapok"
+   ]
+  },
+  "proci": {
+   "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
+   "scanned": 202,
+   "expected": 202,
+   "items": [
+    {
+     "id": "7854689",
+     "url": "https://hardverapro.hu/apro/3400g_elado_2/friss.html",
+     "title": "3400g eladó!",
+     "price": 19995,
+     "priceText": "19 995 Ft",
+     "seller": "Norb3rto",
+     "rating": "+448",
+     "location": "Cegléd, Kecskemét, Nagykőrös",
+     "posted": "2026-12-18T06:34",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+915",
+     "location": "V. kerület",
+     "posted": "2026-12-18T06:00",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
+     ]
+    },
+    {
+     "id": "7505186",
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "title": "AMD AM4-es Processzorok 12.15",
+     "price": 17400,
+     "priceText": "17 400 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+144",
+     "location": "IV. kerület",
+     "posted": "2026-12-18T06:00",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "AMD RYZEN 3 - 3200G PRO (TRAY) 17400 ft",
+      "AMD Ryzen 3 - 3200G 25100 ft",
+      "AMD RYZEN 5 - 3400G (TRAY) 25500 ft",
+      "AMD Ryzen 5 - 3400G 30600 ft",
+      "AMD RYZEN 5 - 5500GT 66500 ft",
+      "AMD RYZEN 7 - 5700G 81800 ft"
+     ]
+    },
+    {
+     "id": "7847102",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
+     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
+     "price": 5000,
+     "priceText": "5 000 Ft",
+     "seller": "Pianoboy",
+     "rating": "+186",
+     "location": "Debrecen, Vámospércs",
+     "posted": "2026-12-17T16:01",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7793994",
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "priceText": "7 000 Ft",
+     "seller": "Tibcso",
+     "rating": "+348",
+     "location": "Dunaföldvár",
+     "posted": "2026-12-17T13:34",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "6717078",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
+     "title": "Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
+     "price": 10000,
+     "priceText": "10 000 Ft",
+     "seller": "novashop",
+     "rating": "+386",
+     "location": "Budapest, Debrecen, Miskolc",
+     "posted": "2026-12-17T12:00",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "AMD Athlon 3000G - 10.000Ft",
+      "Amd Ryzen 3 Pro 3200G - 12.000Ft"
+     ]
+    },
+    {
+     "id": "7841815",
+     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
+     "title": "Ryzen 3 2200G",
+     "price": 4000,
+     "priceText": "4 000 Ft",
+     "seller": "zed1983",
+     "rating": "+212",
+     "location": "Püspökladány",
+     "posted": "2026-12-16",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7847565",
+     "url": "https://hardverapro.hu/apro/ryzen_5_3400g_box_elado/friss.html",
+     "title": "Ryzen 5 3400G BOX eladó.",
+     "price": 20000,
+     "priceText": "20 000 Ft",
+     "seller": "XuChi",
+     "rating": "+267",
+     "location": "XI. kerület",
+     "posted": "2026-12-14",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7824137",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_cpu/friss.html",
+     "title": "AMD Ryzen 3 2200G CPU",
+     "price": 4500,
+     "priceText": "4 500 Ft",
+     "seller": "paler",
+     "rating": "+57",
+     "location": "Kiskunfélegyháza",
+     "posted": "2026-12-12",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7844216",
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_elado_5/friss.html",
+     "title": "AMD Athlon 3000G eladó",
+     "price": 5000,
+     "priceText": "5 000 Ft",
+     "seller": "batmanéhes",
+     "rating": "+1",
+     "location": "Alsónémedi",
+     "posted": "2026-12-12",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7842564",
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_ftub/friss.html",
+     "title": "Amd Athlon 3000G Ryzen 3 1200",
+     "price": 5000,
+     "priceText": "5 000 Ft",
+     "seller": "DajaPécs",
+     "rating": "+1225",
+     "location": "Pécs",
+     "posted": "2026-12-11",
+     "status": "ellenőrizni",
+     "reason": "Több termék a címben, az ár a leírásból derül ki",
+     "descriptionLines": [
+      "Amd Athlon 3000G 5db 10000ft/db"
+     ]
+    },
+    {
+     "id": "7841356",
+     "url": "https://hardverapro.hu/apro/2db_amd_ryzen_3_2200g_with_vega_8_graphics_process/friss.html",
+     "title": "2db AMD Ryzen 3 2200G with VEGA 8 graphics processzor eladó",
+     "price": 4000,
+     "priceText": "4 000 Ft",
+     "seller": "colos890721",
+     "rating": "+114",
+     "location": "Edelény, Miskolc, Sajószentpéter",
+     "posted": "2026-12-10",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7838908",
+     "url": "https://hardverapro.hu/apro/am4_procik_egyben/friss.html",
+     "title": "AM4 procik egyben",
+     "price": 22000,
+     "priceText": "22 000 Ft",
+     "seller": "burtione",
+     "rating": "+300",
+     "location": "Baja",
+     "posted": "2026-12-10",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 5 2400G",
+      "Igen tudom nem törölgettem le őket"
+     ]
+    },
+    {
+     "id": "7832651",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_processzor_am4_integralt_videoka/friss.html",
+     "title": "AMD Ryzen 3 2200G processzor (AM4, integrált videókártyával)",
+     "price": 4000,
+     "priceText": "4 000 Ft",
+     "seller": "dg12",
+     "rating": "+2",
+     "location": "Záhony",
+     "posted": "2026-12-05",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    }
+   ],
+   "droppedBundles": [
+    "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
+    "4 db ryzen proci + 1 félkonfig",
+    "AM4 CPU",
+    "Amd ryzen 7",
+    "Amd proceszor hűtővel",
+    "Eladó 5600G processzorom beszamítok 3600-at.."
+   ]
+  }
+ }
+}
