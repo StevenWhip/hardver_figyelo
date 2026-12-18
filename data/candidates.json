@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T09:38:43Z",
+ "fetchedAt": "2026-12-18T09:45:00Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
@@ -59,8 +59,8 @@
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 202,
-   "expected": 202,
+   "scanned": 203,
+   "expected": 203,
    "items": [
     {
      "id": "7854689",
