@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-18T09:37:57Z",
+ "builtAt": "2026-12-18T09:38:59Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T09:33:03Z",
-   "scanned": 96,
+   "checkedAt": "2026-12-18T09:38:43Z",
+   "scanned": 97,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
@@ -36,7 +36,7 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T09:33:03Z",
+   "checkedAt": "2026-12-18T09:38:43Z",
    "scanned": 202,
    "items": [
     {
@@ -45,7 +45,7 @@
      "seller": "Norb3rto",
      "rating": "+448",
      "key": "7854689",
-     "title": "3400g eladó!",
+     "title": "3400G BOX eladó!",
      "price": 19995,
      "firstSeen": "2026-12-18T09:33:03Z"
     },
