@@ -1,11 +1,22 @@
 {
- "builtAt": "2026-12-18T10:01:32Z",
+ "builtAt": "2026-12-18T19:34:32Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T10:01:14Z",
+   "checkedAt": "2026-12-18T19:33:45Z",
    "scanned": 97,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+145",
+     "key": "7828631:asrock a520m-itx/ac",
+     "title": "ASRock A520M-ITX/AC",
+     "price": 35900,
+     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
      "location": "Kiskunfélegyháza",
@@ -15,17 +26,6 @@
      "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
      "price": 30000,
      "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+144",
-     "key": "7828631:asrock a520m-itx/ac",
-     "title": "ASRock A520M-ITX/AC",
-     "price": 35900,
-     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
@@ -42,30 +42,9 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T10:01:14Z",
-   "scanned": 202,
+   "checkedAt": "2026-12-18T19:33:45Z",
+   "scanned": 205,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/3400g_elado_2/friss.html",
-     "location": "Cegléd, Kecskemét, Nagykőrös",
-     "seller": "Norb3rto",
-     "rating": "+448",
-     "key": "7854689",
-     "title": "3400G BOX eladó!",
-     "price": 19995,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+144",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17400,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
      "location": "V. kerület",
@@ -87,6 +66,48 @@
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+145",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17400,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/3400g_elado_2/friss.html",
+     "location": "Cegléd, Kecskemét, Nagykőrös",
+     "seller": "Norb3rto",
+     "rating": "+448",
+     "key": "7854689",
+     "title": "3400G BOX eladó!",
+     "price": 19995,
+     "firstSeen": "2026-12-18T09:33:03Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_ftub/friss.html",
+     "location": "Pécs",
+     "seller": "DajaPécs",
+     "rating": "+1225",
+     "key": "7842564:athlon 3000g",
+     "title": "Athlon 3000G",
+     "price": 10000,
+     "note": "Gyűjtőhirdetésből: Amd Athlon 3000G Ryzen 3 1200 (5 db elérhető)",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
+     "location": "Püspökladány",
+     "seller": "zed1983",
+     "rating": "+212",
+     "key": "7841815",
+     "title": "Ryzen 3 2200G",
+     "price": 4000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
@@ -131,16 +152,6 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
-     "location": "Püspökladány",
-     "seller": "zed1983",
-     "rating": "+212",
-     "key": "7841815",
-     "title": "Ryzen 3 2200G",
-     "price": 4000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/ryzen_5_3400g_box_elado/friss.html",
      "location": "XI. kerület",
      "seller": "XuChi",
@@ -171,21 +182,10 @@
      "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_ftub/friss.html",
-     "location": "Pécs",
-     "seller": "DajaPécs",
-     "rating": "+1225",
-     "key": "7842564:athlon 3000g",
-     "title": "Athlon 3000G",
-     "price": 10000,
-     "note": "Gyűjtőhirdetésből: Amd Athlon 3000G Ryzen 3 1200 (5 db elérhető)",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/2db_amd_ryzen_3_2200g_with_vega_8_graphics_process/friss.html",
      "location": "Edelény, Miskolc, Sajószentpéter",
      "seller": "colos890721",
-     "rating": "+114",
+     "rating": "+115",
      "key": "7841356",
      "title": "2db AMD Ryzen 3 2200G with VEGA 8 graphics processzor eladó",
      "price": 4000,
