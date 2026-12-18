@@ -1,0 +1,66 @@
+{
+ "7828631@0ac47067d9": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "AM4-es alaplapok 12.15",
+  "entries": [
+   {
+    "model": "ASRock A520M-ITX/AC",
+    "price": 35900
+   }
+  ]
+ },
+ "7245138@99406a0e44": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+  "entries": [
+   {
+    "model": "Ryzen 3 3200G",
+    "price": 14990
+   },
+   {
+    "model": "Ryzen 5 PRO 3400G",
+    "price": 17990
+   }
+  ]
+ },
+ "7505186@00456e7858": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "AMD AM4-es Processzorok 12.15",
+  "entries": [
+   {
+    "model": "Ryzen 3 PRO 3200G (tray)",
+    "price": 17400
+   }
+  ]
+ },
+ "6717078@7772fa38f3": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
+  "entries": [
+   {
+    "model": "Athlon 3000G",
+    "price": 10000
+   },
+   {
+    "model": "Ryzen 3 PRO 3200G",
+    "price": 12000
+   }
+  ]
+ },
+ "7842564@ddbb741a15": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "Amd Athlon 3000G Ryzen 3 1200",
+  "entries": [
+   {
+    "model": "Athlon 3000G",
+    "price": 10000,
+    "note": "5 db elérhető"
+   }
+  ]
+ },
+ "7838908@ea278fc876": {
+  "decidedAt": "2026-12-18T10:00:50Z",
+  "title": "AM4 procik egyben",
+  "entries": []
+ }
+}
