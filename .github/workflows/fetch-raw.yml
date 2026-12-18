@@ -1,0 +1,30 @@
+name: Nyers oldalak letöltése (teszt)
+
+on:
+  workflow_dispatch: # kézzel indítható az Actions fülön
+  push: # és magától lefut, ha a szkript vagy a folyamat változik
+    paths:
+      - scripts/fetch_raw.py
+      - .github/workflows/fetch-raw.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/fetch_raw.py
+      - name: Eredmény mentése a tárolóba
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw
+          git commit -m "Nyers oldalak letöltése" || echo "Nincs változás"
+          git push
