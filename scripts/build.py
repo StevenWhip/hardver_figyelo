@@ -12,10 +12,10 @@ AI döntése alapján lesz sor; amelyikről még nincs döntés, az "feldolgozá
 vár" listára kerül. Az új hirdetést és az árváltozást az előző eredménnyel
 összevetve jelöljük.
 
-verdicts.json formája (kulcs: "<hirdetés id>@<feladás ideje>", ahogy a
-candidates.json-ban a "key" mező mutatja):
+verdicts.json formája (kulcs: a candidates.json "key" mezője, vagyis
+"<hirdetés id>@<a releváns leírássorok lenyomata>"):
 {
-  "7854795@2026-12-15T10:20": {
+  "7505186@3f2a9c01be": {
     "decidedAt": "2026-12-18T08:05:00Z",
     "entries": [
       {"model": "Ryzen 3 3200G", "price": 14990, "note": "rövid megjegyzés"}

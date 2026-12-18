@@ -12,6 +12,7 @@ Használat:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -251,7 +252,7 @@ def scrape(offline: Path | None) -> dict:
             for k in ("iced", "business"):
                 item.pop(k)
             if status == "ellenőrizni":
-                key = item["key"]
+                key = f"{ad['id']}@{ad['posted']}"  # a leírás-gyorsítótár kulcsa
                 desc = cache.get(key)
                 if desc is None:
                     if offline:
@@ -270,6 +271,11 @@ def scrape(offline: Path | None) -> dict:
                     dropped.append(ad["title"])
                     continue
                 item["descriptionLines"] = lines
+                # Az AI döntésének kulcsa a releváns sorok tartalmából készül, így
+                # csak akkor kell újra döntenie, ha ezek a sorok megváltoztak
+                # (a hirdetés puszta frissítése, "felhúzása" nem számít).
+                digest = hashlib.sha1("\n".join(lines).encode()).hexdigest()[:10]
+                item["key"] = f"{ad['id']}@{digest}"
             items.append(item)
         result["lists"][name] = {
             "url": cfg["url"],
