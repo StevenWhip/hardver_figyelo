@@ -2,10 +2,11 @@ name: Hirdetések letöltése és összesítése
 
 on:
   schedule:
-    - cron: "17 6,18 * * *" # 7:17 és 19:17 magyar téli idő szerint (UTC-ben megadva)
+    - cron: "17 6,18 * * *" # tartalék: 7:17 és 19:17 (téli idő); a GitHub ezt néha kihagyja
   workflow_dispatch: # kézzel indítható az Actions fülön
-  push: # és magától lefut, ha a szkriptek, az AI döntései vagy a folyamat változik
+  push: # és magától lefut, ha a szkriptek, az AI döntései, a jelzőfájl vagy a folyamat változik
     paths:
+      - data/trigger.txt # ezt a Claude-os feladat frissíti, hogy elindítsa a letöltést
       - scripts/scrape.py
       - scripts/build.py
       - data/verdicts.json
