@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T09:45:00Z",
+ "fetchedAt": "2026-12-18T09:54:45Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
@@ -30,7 +30,7 @@
      "rating": "+144",
      "location": "IV. kerület",
      "posted": "2026-12-18T08:00",
-     "key": "7828631@2026-12-18T08:00",
+     "key": "7828631@0ac47067d9",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
      "descriptionLines": [
@@ -86,7 +86,7 @@
      "rating": "+915",
      "location": "V. kerület",
      "posted": "2026-12-18T06:00",
-     "key": "7245138@2026-12-18T06:00",
+     "key": "7245138@99406a0e44",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
      "descriptionLines": [
@@ -105,7 +105,7 @@
      "rating": "+144",
      "location": "IV. kerület",
      "posted": "2026-12-18T06:00",
-     "key": "7505186@2026-12-18T06:00",
+     "key": "7505186@00456e7858",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
      "descriptionLines": [
@@ -155,7 +155,7 @@
      "rating": "+386",
      "location": "Budapest, Debrecen, Miskolc",
      "posted": "2026-12-17T12:00",
-     "key": "6717078@2026-12-17T12:00",
+     "key": "6717078@7772fa38f3",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
      "descriptionLines": [
@@ -229,7 +229,7 @@
      "rating": "+1225",
      "location": "Pécs",
      "posted": "2026-12-11",
-     "key": "7842564@2026-12-11",
+     "key": "7842564@ddbb741a15",
      "status": "ellenőrizni",
      "reason": "Több termék a címben, az ár a leírásból derül ki",
      "descriptionLines": [
@@ -260,7 +260,7 @@
      "rating": "+300",
      "location": "Baja",
      "posted": "2026-12-10",
-     "key": "7838908@2026-12-10",
+     "key": "7838908@ea278fc876",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
      "descriptionLines": [
