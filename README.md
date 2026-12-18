@@ -8,3 +8,7 @@ HardverApró hirdetések figyelése: AM4 ITX alaplapok és integrált grafikás 
 - `.github/workflows/scrape.yml`: lefuttatja a feldolgozót és elmenti az eredményt.
 
 Helyi teszt a letöltött oldalakon: `python scripts/scrape.py --offline raw --out /tmp/candidates.json`
+- `scripts/build.py`: összeállítja a weboldal adatait (`docs/result.json`) a jelöltekből, az AI döntéseiből (`data/verdicts.json`) és az előző eredményből; jelöli az új hirdetéseket és az árváltozásokat.
+- `docs/index.html`: a weboldal (GitHub Pages, forrás: `main` ág, `/docs` mappa).
+
+A folyamat naponta 7:17-kor és 19:17-kor fut (téli időszámítás szerint). Az AI csak a gyűjtőhirdetésekről dönt: a `data/candidates.json` "ellenőrizni" jelöltjeiről a `data/verdicts.json`-ba ír, és a feltöltése után a weboldal magától frissül.

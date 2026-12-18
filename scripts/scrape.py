@@ -247,11 +247,11 @@ def scrape(offline: Path | None) -> dict:
             if not verdict:
                 continue
             status, reason = verdict
-            item = {**ad, "status": status, "reason": reason}
+            item = {**ad, "key": f"{ad['id']}@{ad['posted']}", "status": status, "reason": reason}
             for k in ("iced", "business"):
                 item.pop(k)
             if status == "ellenőrizni":
-                key = f"{ad['id']}@{ad['posted']}"
+                key = item["key"]
                 desc = cache.get(key)
                 if desc is None:
                     if offline:

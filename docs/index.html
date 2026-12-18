@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hardver hirdetésfigyelő</title>
+<meta name="description" content="Használt számítógép-alkatrészek hirdetésfigyelője két táblázattal: AM4-es ITX alaplapok és integrált grafikás AM4 processzorok. Mindig a legutóbbi ellenőrzés állapotát mutatja, az új hirdetéseket és az árváltozásokat kiemeli. Kék fejléc, fehér táblázatok, narancs jelölések. Más néven apróhirdetés-figyelő, árfigyelő.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..100,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1230);--ink:light-dark(#10183a,#eef1ff);--soft:light-dark(#4f587c,#aab3d8);--line:light-dark(#d5d9e8,#2a3564);--band:light-dark(#1636a6,#142a80);--hot:light-dark(#b84300,#ff9a52);--mark:light-dark(#fff0e2,#2f2230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}a{color:inherit}a:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:2px}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;padding-block:26px 24px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.05;font-weight:700;font-stretch:90%;text-wrap:balance}
+#sum{margin-top:10px;font-size:17px}
+#warn{margin-top:10px;padding:8px 12px;background:#fff;color:#7a2c00;border-radius:4px;width:fit-content}
+</style>
+<header><div class="in">
+<h1>Hardver hirdetésfigyelő</h1>
+<p id="sum" role="status">Adatok betöltése…</p>
+<p id="warn" hidden></p>
+</div></header>
+<style>
+section{padding-block:30px 6px}section:last-child{padding-bottom:48px}
+.top{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-content:space-between;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+h2{font-size:24px;line-height:1.2;font-weight:700;font-stretch:90%}
+.top p{color:var(--soft);font-size:15px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{text-align:start;font-size:14px;font-weight:500;color:var(--soft);padding:10px 12px 8px 0}
+td{padding:13px 12px 13px 0;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+tbody tr:first-child td{border-top:0}
+th:first-child,td:first-child{padding-left:12px}
+th:nth-child(1){width:48%}th:nth-child(2){width:17%}
+td:first-child a{font-weight:600;text-underline-offset:3px;text-decoration-thickness:1px}
+td:nth-child(2){font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+td:nth-child(n+3){color:var(--soft);font-size:15px}
+.hit td{background:var(--mark)}
+.tag{display:inline-block;margin-right:8px;padding:0 7px;border-radius:3px;background:var(--hot);color:var(--bg);font-size:13px;font-weight:700;line-height:1.55}
+s{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.note{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+.none{padding:22px 12px;color:var(--soft)}
+.wait{padding:14px 12px 0;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:640px){
+thead{display:none}table,tbody{display:block}
+tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:14px 10px;border-top:1px solid var(--line)}
+tbody tr:first-child{border-top:0}.hit{background:var(--mark)}
+td,td:first-child{padding:0;border:0}.hit td{background:none}
+td:nth-child(2){text-align:end}td:nth-child(3){grid-row:2}td:nth-child(4){grid-row:2;text-align:end}
+}
+</style>
+<main class="in">
+<section id="alaplap">
+<div class="top"><h2>AM4 ITX alaplapok</h2><p class="when"></p></div>
+<div class="body"><p class="none">Betöltés…</p></div>
+</section>
+<section id="proci">
+<div class="top"><h2>AM4 processzorok integrált grafikával, 20 000 Ft-ig</h2><p class="when"></p></div>
+<div class="body"><p class="none">Betöltés…</p></div>
+</section>
+</main>
+<script>
+{
+const DAY=864e5, KEYS=['alaplap','proci'], NAMES={alaplap:'alaplap',proci:'processzor'}, state={}, $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const ft=n=>typeof n==='number'?n.toLocaleString('hu-HU').replace(/\s/g,' ')+' Ft':'nincs ár';
+const ms=v=>{const t=Date.parse(v);return isNaN(t)?0:t};
+const when=v=>{const d=new Date(v),n=new Date(),y=new Date(n);y.setDate(n.getDate()-1);
+  const h=d.toLocaleTimeString('hu-HU',{hour:'2-digit',minute:'2-digit'}),s=d.toDateString();
+  return s===n.toDateString()?'ma '+h:s===y.toDateString()?'tegnap '+h:d.toLocaleDateString('hu-HU',{month:'long',day:'numeric'})+' '+h};
+// Egy jelölés 24 óráig látszik; az első ellenőrzés tételei nem számítanak újnak.
+const isNew=(i,l)=>ms(i.firstSeen)>ms(l.startedAt)&&ms(l.checkedAt)-ms(i.firstSeen)<DAY;
+const moved=(i,l)=>typeof i.prevPrice==='number'&&typeof i.price==='number'&&i.prevPrice!==i.price&&ms(i.priceChangedAt)>0&&ms(l.checkedAt)-ms(i.priceChangedAt)<DAY;
+
+function row(i,l){
+  const n=isNew(i,l),m=moved(i,l),tr=el('tr',n||m?'hit':''),a=el('td'),p=el('td');
+  if(n)a.append(el('span','tag','Új'));
+  else if(m)a.append(el('span','tag',i.price<i.prevPrice?'Olcsóbb':'Drágább'));
+  const u=String(i.url||''),t=el(u.startsWith('https://hardverapro.hu/')?'a':'span','',i.title||'Névtelen hirdetés');
+  if(t.tagName==='A'){t.href=u;t.target='_blank';t.rel='noopener'}
+  a.append(t);if(i.note)a.append(el('span','note',i.note));
+  if(m)p.append(el('s','',ft(i.prevPrice)));
+  p.append(ft(i.price));
+  tr.append(a,p,el('td','',i.location||''),el('td','',[i.seller,i.rating&&'('+i.rating+')'].filter(Boolean).join(' ')));
+  return tr;
+}
+function draw(k){
+  const l=state[k],box=$('#'+k+' .body'),w=$('#'+k+' .when');
+  if(!l){w.textContent='';box.replaceChildren(el('p','none','Még nem volt ellenőrzés. Az első futás után itt jelennek meg a hirdetések.'));return}
+  w.textContent='Ellenőrizve: '+when(l.checkedAt);
+  const items=(Array.isArray(l.items)?[...l.items]:[]).sort((x,y)=>(x.price??1e12)-(y.price??1e12));
+  if(!items.length){box.replaceChildren(el('p','none','Most nincs a feltételeknek megfelelő hirdetés.'));pend(l,box);return}
+  const t=el('table'),h=el('thead'),r=el('tr'),b=el('tbody');
+  for(const x of['Hirdetés','Ár','Helyszín','Eladó']){const c=el('th','',x);c.scope='col';r.append(c)}
+  h.append(r);b.append(...items.map(i=>row(i,l)));t.append(h,b);box.replaceChildren(t);
+  pend(l,box);
+}
+function pend(l,box){
+  const p=Array.isArray(l.pending)?l.pending:[];if(!p.length)return;
+  const d=el('p','wait',p.length+' gyűjtőhirdetés még feldolgozásra vár: ');
+  p.forEach((x,n)=>{const u=String(x.url||''),a=el(u.startsWith('https://hardverapro.hu/')?'a':'span','',x.title||'');if(a.tagName==='A'){a.href=u;a.target='_blank';a.rel='noopener'}d.append(n?', ':'',a)});
+  box.append(d);
+}
+function head(){
+  const have=KEYS.filter(k=>state[k]);
+  if(!have.length){$('#sum').textContent='Az első ellenőrzésre vár.';return}
+  let c=0;const parts=have.map(k=>{const l=state[k],a=l.items||[];c+=a.filter(i=>isNew(i,l)||moved(i,l)).length;return a.length+' '+NAMES[k]});
+  $('#sum').textContent=parts.join(' és ')+' elérhető, '+(c?c+' változás az elmúlt 24 órában.':'nincs friss változás.');
+  const old=have.filter(k=>Date.now()-ms(state[k].checkedAt)>1.25*DAY);
+  if(old.length)warn('A lista egy napnál régebbi, lehet, hogy az ellenőrzés nem futott le.');else warn('');
+}
+function warn(t){const w=$('#warn');w.textContent=t;w.hidden=!t}
+function fail(t){if(!KEYS.some(k=>state[k])){$('#sum').textContent=t;for(const k of KEYS)$('#'+k+' .body').replaceChildren(el('p','none','Nincs megjeleníthető adat.'))}else warn('A lista lehet, hogy nem friss: most nem érhető el az adattár.')}
+
+async function start(){
+  let r;
+  try{
+    const res=await fetch('result.json?t='+Date.now(),{cache:'no-store'});
+    if(!res.ok)throw 0;
+    r=await res.json();
+  }catch(e){fail('Az adatok most nem érhetők el. Próbáld újra kicsit később.');return}
+  for(const k of KEYS)state[k]=r.lists?.[k];
+  KEYS.forEach(draw);head();
+}
+start();
+}
+</script>
+</body>
+</html>

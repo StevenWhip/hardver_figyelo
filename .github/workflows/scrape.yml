@@ -1,10 +1,14 @@
-name: Hirdetések feldolgozása
+name: Hirdetések letöltése és összesítése
 
 on:
+  schedule:
+    - cron: "17 6,18 * * *" # 7:17 és 19:17 magyar téli idő szerint (UTC-ben megadva)
   workflow_dispatch: # kézzel indítható az Actions fülön
-  push: # és magától lefut, ha a szkript vagy a folyamat változik
+  push: # és magától lefut, ha a szkriptek, az AI döntései vagy a folyamat változik
     paths:
       - scripts/scrape.py
+      - scripts/build.py
+      - data/verdicts.json
       - .github/workflows/scrape.yml
 
 permissions:
@@ -23,12 +27,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
-      - run: python scripts/scrape.py
+      # A letöltés csak ütemezett vagy kézi futáskor, illetve a letöltő
+      # változásakor fut; az AI döntéseinek feltöltésekor elég az összesítés.
+      - name: Hirdetések letöltése
+        if: github.event_name != 'push' || !(contains(join(github.event.commits.*.modified, ' '), 'data/verdicts.json') || contains(join(github.event.commits.*.added, ' '), 'data/verdicts.json'))
+        run: python scripts/scrape.py
+      - name: Weboldal adatainak összeállítása
+        run: python scripts/build.py
       - name: Eredmény mentése a tárolóba
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data docs
           git commit -m "Hirdetések frissítése" || echo "Nincs változás"
           git pull --rebase -q
           git push
