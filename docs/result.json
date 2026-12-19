@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-19T19:02:32Z",
+ "builtAt": "2026-12-19T21:15:50Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-19T19:02:01Z",
-   "scanned": 95,
+   "checkedAt": "2026-12-19T21:15:33Z",
+   "scanned": 96,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/asus_rog_strix_x570-i_gaming_mini-itx_alaplap/friss.html",
@@ -52,8 +52,8 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-19T19:02:01Z",
-   "scanned": 203,
+   "checkedAt": "2026-12-19T21:15:33Z",
+   "scanned": 202,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/3400g_elado_2/friss.html",
@@ -64,6 +64,17 @@
      "title": "3400G BOX eladó!",
      "price": 19995,
      "firstSeen": "2026-12-18T09:33:03Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+145",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17400,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -88,17 +99,6 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+145",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17400,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
      "location": "Debrecen, Vámospércs",
      "seller": "Pianoboy",
@@ -106,16 +106,6 @@
      "key": "7847102",
      "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
      "price": 5000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+348",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
      "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
@@ -139,6 +129,16 @@
      "price": 12000,
      "note": "Gyűjtőhirdetésből: Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+348",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",

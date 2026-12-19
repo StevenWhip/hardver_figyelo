@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-19T19:02:01Z",
+ "fetchedAt": "2026-12-19T21:15:33Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 95,
-   "expected": 95,
+   "scanned": 96,
+   "expected": 96,
    "items": [
     {
      "id": "7857353",
@@ -72,8 +72,8 @@
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 203,
-   "expected": 203,
+   "scanned": 202,
+   "expected": 202,
    "items": [
     {
      "id": "7854689",
@@ -84,29 +84,10 @@
      "seller": "Norb3rto",
      "rating": "+448",
      "location": "Cegléd, Kecskemét, Nagykőrös",
-     "posted": "2026-12-19T19:30",
-     "key": "7854689@2026-12-19T19:30",
+     "posted": "2026-12-19T22:08",
+     "key": "7854689@2026-12-19T22:08",
      "status": "biztos",
      "reason": "Típus a címben"
-    },
-    {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+916",
-     "location": "V. kerület",
-     "posted": "2026-12-19T18:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
-     ]
     },
     {
      "id": "7505186",
@@ -131,6 +112,25 @@
      ]
     },
     {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+916",
+     "location": "V. kerület",
+     "posted": "2026-12-19T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
+     ]
+    },
+    {
      "id": "7847102",
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
      "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
@@ -141,20 +141,6 @@
      "location": "Debrecen, Vámospércs",
      "posted": "2026-12-19T12:57",
      "key": "7847102@2026-12-19T12:57",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7793994",
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "priceText": "7 000 Ft",
-     "seller": "Tibcso",
-     "rating": "+348",
-     "location": "Dunaföldvár",
-     "posted": "2026-12-19T12:00",
-     "key": "7793994@2026-12-19T12:00",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -175,6 +161,20 @@
       "AMD Athlon 3000G - 10.000Ft",
       "Amd Ryzen 3 Pro 3200G - 12.000Ft"
      ]
+    },
+    {
+     "id": "7793994",
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "priceText": "7 000 Ft",
+     "seller": "Tibcso",
+     "rating": "+348",
+     "location": "Dunaföldvár",
+     "posted": "2026-12-19T12:00",
+     "key": "7793994@2026-12-19T12:00",
+     "status": "biztos",
+     "reason": "Típus a címben"
     },
     {
      "id": "7841815",
