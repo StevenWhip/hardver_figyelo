@@ -1,21 +1,11 @@
 {
- "builtAt": "2026-12-18T21:57:55Z",
+ "builtAt": "2026-12-19T07:02:14Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T21:57:39Z",
-   "scanned": 96,
+   "checkedAt": "2026-12-19T07:01:47Z",
+   "scanned": 94,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
-     "location": "Kecskemét",
-     "seller": "TechDeFib",
-     "rating": "+79",
-     "key": "7840924",
-     "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
-     "price": 39000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
      "location": "IV. kerület",
@@ -26,6 +16,16 @@
      "price": 35900,
      "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
+     "location": "Kecskemét",
+     "seller": "TechDeFib",
+     "rating": "+80",
+     "key": "7840924",
+     "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
+     "price": 39000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
@@ -42,19 +42,9 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-18T21:57:39Z",
-   "scanned": 202,
+   "checkedAt": "2026-12-19T07:01:47Z",
+   "scanned": 204,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
-     "location": "Püspökladány",
-     "seller": "zed1983",
-     "rating": "+212",
-     "key": "7841815",
-     "title": "Ryzen 3 2200G",
-     "price": 4000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
      "location": "IV. kerület",
@@ -87,6 +77,16 @@
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
+     "location": "Püspökladány",
+     "seller": "zed1983",
+     "rating": "+212",
+     "key": "7841815",
+     "title": "Ryzen 3 2200G",
+     "price": 4000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/3400g_elado_2/friss.html",
