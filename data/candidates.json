@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-20T19:02:16Z",
+ "fetchedAt": "2026-12-20T21:34:45Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 96,
-   "expected": 96,
+   "scanned": 97,
+   "expected": 97,
    "items": [
     {
      "id": "7858115",
@@ -15,8 +15,8 @@
      "seller": "Sefter",
      "rating": "+87",
      "location": "Budapest, Dunaharaszti",
-     "posted": "2026-12-20T17:11",
-     "key": "7858115@2026-12-20T17:11",
+     "posted": "2026-12-20T21:45",
+     "key": "7858115@2026-12-20T21:45",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -75,6 +75,20 @@
    "scanned": 209,
    "expected": 209,
    "items": [
+    {
+     "id": "7841815",
+     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
+     "title": "Ryzen 3 2200G",
+     "price": 4000,
+     "priceText": "4 000 Ft",
+     "seller": "zed1983",
+     "rating": "+212",
+     "location": "Püspökladány",
+     "posted": "2026-12-20T22:09",
+     "key": "7841815@2026-12-20T22:09",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7858164",
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
@@ -155,20 +169,6 @@
      "location": "Debrecen, Vámospércs",
      "posted": "2026-12-20T13:14",
      "key": "7847102@2026-12-20T13:14",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7841815",
-     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
-     "title": "Ryzen 3 2200G",
-     "price": 4000,
-     "priceText": "4 000 Ft",
-     "seller": "zed1983",
-     "rating": "+212",
-     "location": "Püspökladány",
-     "posted": "2026-12-20T12:00",
-     "key": "7841815@2026-12-20T12:00",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -297,10 +297,10 @@
     }
    ],
    "droppedBundles": [
+    "4 db ryzen proci + 1 félkonfig",
     "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
     "Eladó 5600G processzorom beszamítok 3600-at..",
     "AM4 CPU, Hűtés, Rögzítő hátlap",
-    "4 db ryzen proci + 1 félkonfig",
     "Amd ryzen 7",
     "Amd proceszor hűtővel"
    ]

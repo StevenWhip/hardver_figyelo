@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-20T19:02:45Z",
+ "builtAt": "2026-12-20T21:35:05Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-20T19:02:16Z",
-   "scanned": 96,
+   "checkedAt": "2026-12-20T21:34:45Z",
+   "scanned": 97,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450i_aorus_pro_wifi_2/friss.html",
@@ -52,9 +52,19 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-20T19:02:16Z",
+   "checkedAt": "2026-12-20T21:34:45Z",
    "scanned": 209,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
+     "location": "Püspökladány",
+     "seller": "zed1983",
+     "rating": "+212",
+     "key": "7841815",
+     "title": "Ryzen 3 2200G",
+     "price": 4000,
+     "firstSeen": "2026-12-18T09:33:03Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
      "location": "Helvécia, Kecskemét",
@@ -116,16 +126,6 @@
      "key": "7847102",
      "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
      "price": 5000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
-     "location": "Püspökladány",
-     "seller": "zed1983",
-     "rating": "+212",
-     "key": "7841815",
-     "title": "Ryzen 3 2200G",
-     "price": 4000,
      "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
