@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-21T07:02:25Z",
+ "builtAt": "2026-12-21T07:03:38Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-21T07:01:50Z",
-   "scanned": 96,
+   "checkedAt": "2026-12-21T07:03:21Z",
+   "scanned": 95,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -52,8 +52,8 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-21T07:01:50Z",
-   "scanned": 209,
+   "checkedAt": "2026-12-21T07:03:21Z",
+   "scanned": 208,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
@@ -87,6 +87,17 @@
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/hibatlan_amd_ryzen_3_2200g_ryzen_5_1600x_ryzen_7_1/friss.html",
+     "location": "Budapest, XXII. kerület",
+     "seller": "Casoli",
+     "rating": "+772",
+     "key": "7859439:ryzen 3 2200g",
+     "title": "Ryzen 3 2200G",
+     "price": 6000,
+     "note": "Gyűjtőhirdetésből: Hibátlan - AMD Ryzen 3 2200G - Ryzen 5 1600X - Ryzen 7 1700 - AM4 foglalatba",
+     "firstSeen": "2026-12-21T07:03:21Z"
     },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
@@ -222,12 +233,7 @@
      "firstSeen": "2026-12-18T09:33:03Z"
     }
    ],
-   "pending": [
-    {
-     "title": "Hibátlan - AMD Ryzen 3 2200G - Ryzen 5 1600X - Ryzen 7 1700 - AM4 foglalatba",
-     "url": "https://hardverapro.hu/apro/hibatlan_amd_ryzen_3_2200g_ryzen_5_1600x_ryzen_7_1/friss.html"
-    }
-   ]
+   "pending": []
   }
  }
 }
