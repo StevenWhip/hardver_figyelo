@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-21T19:01:54Z",
+ "fetchedAt": "2026-12-22T00:32:43Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 101,
-   "expected": 101,
+   "scanned": 106,
+   "expected": 106,
    "items": [
     {
      "id": "7858115",
@@ -15,8 +15,8 @@
      "seller": "Sefter",
      "rating": "+87",
      "location": "Budapest, Dunaharaszti",
-     "posted": "2026-12-21T19:59",
-     "key": "7858115@2026-12-21T19:59",
+     "posted": "2026-12-21T21:49",
+     "key": "7858115@2026-12-21T21:49",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -27,7 +27,7 @@
      "price": 39000,
      "priceText": "39 000 Ft",
      "seller": "TechDeFib",
-     "rating": "+80",
+     "rating": "+81",
      "location": "Kecskemét",
      "posted": "2026-12-21T18:27",
      "key": "7840924@2026-12-21T18:27",
@@ -81,15 +81,30 @@
     }
    ],
    "droppedBundles": [
+    "ASROCK B-450M-HDV alaplap dobozosan",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "Félkonfig - Alaplap + proci + ramok"
    ]
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 201,
-   "expected": 201,
+   "scanned": 200,
+   "expected": 200,
    "items": [
+    {
+     "id": "7858164",
+     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
+     "title": "Ryzen 3 3200G OEM",
+     "price": 14000,
+     "priceText": "14 000 Ft",
+     "seller": "nonobacsi",
+     "rating": "+21",
+     "location": "Helvécia, Kecskemét",
+     "posted": "2026-12-21T22:05",
+     "key": "7858164@2026-12-21T22:05",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7847102",
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
@@ -97,7 +112,7 @@
      "price": 5000,
      "priceText": "5 000 Ft",
      "seller": "Pianoboy",
-     "rating": "+186",
+     "rating": "+188",
      "location": "Debrecen, Vámospércs",
      "posted": "2026-12-21T19:33",
      "key": "7847102@2026-12-21T19:33",
@@ -133,25 +148,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+917",
-     "location": "V. kerület",
-     "posted": "2026-12-21T18:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
-     ]
-    },
-    {
      "id": "7505186",
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
      "title": "AMD AM4-es Processzorok 12.15",
@@ -174,32 +170,23 @@
      ]
     },
     {
-     "id": "7858164",
-     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
-     "title": "Ryzen 3 3200G OEM",
-     "price": 14000,
-     "priceText": "14 000 Ft",
-     "seller": "nonobacsi",
-     "rating": "+21",
-     "location": "Helvécia, Kecskemét",
-     "posted": "2026-12-21T17:45",
-     "key": "7858164@2026-12-21T17:45",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7793994",
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "priceText": "7 000 Ft",
-     "seller": "Tibcso",
-     "rating": "+348",
-     "location": "Dunaföldvár",
-     "posted": "2026-12-21T12:00",
-     "key": "7793994@2026-12-21T12:00",
-     "status": "biztos",
-     "reason": "Típus a címben"
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+917",
+     "location": "V. kerület",
+     "posted": "2026-12-21T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
+     ]
     },
     {
      "id": "6717078",
@@ -218,6 +205,20 @@
       "AMD Athlon 3000G - 10.000Ft",
       "Amd Ryzen 3 Pro 3200G - 12.000Ft"
      ]
+    },
+    {
+     "id": "7793994",
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "priceText": "7 000 Ft",
+     "seller": "Tibcso",
+     "rating": "+348",
+     "location": "Dunaföldvár",
+     "posted": "2026-12-21T12:00",
+     "key": "7793994@2026-12-21T12:00",
+     "status": "biztos",
+     "reason": "Típus a címben"
     },
     {
      "id": "7859762",
@@ -260,8 +261,8 @@
      "seller": "zed1983",
      "rating": "+212",
      "location": "Püspökladány",
-     "posted": "2026-12-20T22:09",
-     "key": "7841815@2026-12-20T22:09",
+     "posted": "2026-12-20",
+     "key": "7841815@2026-12-20",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -274,8 +275,8 @@
      "seller": "DraXoN",
      "rating": "+63",
      "location": "Tóalmás",
-     "posted": "2026-12-20T13:25",
-     "key": "7858316@2026-12-20T13:25",
+     "posted": "2026-12-20",
+     "key": "7858316@2026-12-20",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -361,7 +362,6 @@
     "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
     "AM4 CPU, Hűtés, Rögzítő hátlap",
     "ÚJ AMD Ryzen 7 5700G 8-Core 3.8GHz AM4 Box (100-100000263BOX) Processzor",
-    "Eladó 5600G processzorom beszamítok 3600-at..",
     "4 db ryzen proci + 1 félkonfig",
     "Amd ryzen 7",
     "Amd proceszor hűtővel"
