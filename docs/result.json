@@ -1,16 +1,26 @@
 {
- "builtAt": "2026-12-22T19:02:39Z",
+ "builtAt": "2026-12-22T23:04:13Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-22T19:02:01Z",
-   "scanned": 98,
+   "checkedAt": "2026-12-22T23:03:45Z",
+   "scanned": 99,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/gigabyte_b450i_aorus_pro_wifi_2/friss.html",
+     "location": "Budapest, Dunaharaszti",
+     "seller": "Sefter",
+     "rating": "+87",
+     "key": "7858115",
+     "title": "Gigabyte B450I Aorus Pro Wifi",
+     "price": 29000,
+     "firstSeen": "2026-12-20T12:11:08Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
      "location": "Kecskemét",
      "seller": "TechDeFib",
-     "rating": "+81",
+     "rating": "+82",
      "key": "7840924",
      "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
      "price": 39000,
@@ -26,16 +36,6 @@
      "price": 35900,
      "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
      "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/gigabyte_b450i_aorus_pro_wifi_2/friss.html",
-     "location": "Budapest, Dunaharaszti",
-     "seller": "Sefter",
-     "rating": "+87",
-     "key": "7858115",
-     "title": "Gigabyte B450I Aorus Pro Wifi",
-     "price": 29000,
-     "firstSeen": "2026-12-20T12:11:08Z"
     },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_x570_i_aorus_pro_wifi_am4_mini-itx_pcie_4/friss.html",
@@ -62,9 +62,20 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-22T19:02:01Z",
-   "scanned": 201,
+   "checkedAt": "2026-12-22T23:03:45Z",
+   "scanned": 197,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/hibatlan_amd_ryzen_3_2200g_ryzen_5_1600x_ryzen_7_1/friss.html",
+     "location": "Budapest, XXII. kerület",
+     "seller": "Casoli",
+     "rating": "+772",
+     "key": "7859439:ryzen 3 2200g",
+     "title": "Ryzen 3 2200G",
+     "price": 6000,
+     "note": "Gyűjtőhirdetésből: Hibátlan - AMD Ryzen 3 2200G - Ryzen 5 1600X - Ryzen 7 1700 - AM4 foglalatba",
+     "firstSeen": "2026-12-21T07:03:21Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
      "location": "Tokodaltáró",
@@ -74,6 +85,17 @@
      "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
      "price": 5000,
      "firstSeen": "2026-12-21T15:13:43Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+154",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17400,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -98,17 +120,6 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+154",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17400,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
      "location": "Helvécia, Kecskemét",
      "seller": "nonobacsi",
@@ -117,6 +128,16 @@
      "title": "Ryzen 3 3200G OEM",
      "price": 14000,
      "firstSeen": "2026-12-20T12:11:08Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+348",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
@@ -141,16 +162,6 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+348",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
      "location": "Debrecen, Vámospércs",
      "seller": "Pianoboy",
@@ -164,7 +175,7 @@
      "url": "https://hardverapro.hu/apro/amd_ryzen_5_2400g_oem/friss.html",
      "location": "Békéscsaba, Gyula, Sarkad",
      "seller": "skilleeer",
-     "rating": "+194",
+     "rating": "+195",
      "key": "7859358",
      "title": "AMD Ryzen 5 2400G OEM",
      "price": 8000,
@@ -179,17 +190,6 @@
      "title": "AMD RYZEN3 3200G",
      "price": 9000,
      "firstSeen": "2026-12-21T15:13:43Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/hibatlan_amd_ryzen_3_2200g_ryzen_5_1600x_ryzen_7_1/friss.html",
-     "location": "Budapest, XXII. kerület",
-     "seller": "Casoli",
-     "rating": "+772",
-     "key": "7859439:ryzen 3 2200g",
-     "title": "Ryzen 3 2200G",
-     "price": 6000,
-     "note": "Gyűjtőhirdetésből: Hibátlan - AMD Ryzen 3 2200G - Ryzen 5 1600X - Ryzen 7 1700 - AM4 foglalatba",
-     "firstSeen": "2026-12-21T07:03:21Z"
     },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
