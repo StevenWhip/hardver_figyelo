@@ -1,11 +1,22 @@
 {
- "builtAt": "2026-12-24T13:50:24Z",
+ "builtAt": "2026-12-24T19:02:26Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-24T13:49:43Z",
-   "scanned": 87,
+   "checkedAt": "2026-12-24T19:02:00Z",
+   "scanned": 85,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+154",
+     "key": "7828631:asrock a520m-itx/ac",
+     "title": "ASRock A520M-ITX/AC",
+     "price": 35900,
+     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450i_aorus_pro_wifi_2/friss.html",
      "location": "Budapest, Dunaharaszti",
@@ -25,17 +36,6 @@
      "title": "Gigabyte X570 I AORUS PRO WIFI (AM4, Mini-ITX, PCIe 4.0, Wi-Fi 6)",
      "price": 59990,
      "firstSeen": "2026-12-21T19:01:54Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+154",
-     "key": "7828631:asrock a520m-itx/ac",
-     "title": "ASRock A520M-ITX/AC",
-     "price": 35900,
-     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
@@ -62,18 +62,20 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-24T13:49:43Z",
-   "scanned": 186,
+   "checkedAt": "2026-12-24T19:02:00Z",
+   "scanned": 185,
    "items": [
     {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+348",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "firstSeen": "2026-12-18T09:33:03Z"
+     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
+     "location": "Helvécia, Kecskemét",
+     "seller": "nonobacsi",
+     "rating": "+21",
+     "key": "7858164",
+     "title": "Ryzen 3 3200G OEM",
+     "price": 12000,
+     "firstSeen": "2026-12-20T12:11:08Z",
+     "prevPrice": 14000,
+     "priceChangedAt": "2026-12-24T19:02:00Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -109,6 +111,16 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+349",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
+    },
+    {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
      "location": "Tokodaltáró",
      "seller": "Christians",
@@ -117,16 +129,6 @@
      "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
      "price": 5000,
      "firstSeen": "2026-12-21T15:13:43Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
-     "location": "Helvécia, Kecskemét",
-     "seller": "nonobacsi",
-     "rating": "+21",
-     "key": "7858164",
-     "title": "Ryzen 3 3200G OEM",
-     "price": 14000,
-     "firstSeen": "2026-12-20T12:11:08Z"
     },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
@@ -139,17 +141,6 @@
      "firstSeen": "2026-12-18T09:33:03Z",
      "prevPrice": 4000,
      "priceChangedAt": "2026-12-23T22:54:39Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/hibatlan_amd_ryzen_3_2200g_ryzen_5_1600x_ryzen_7_1/friss.html",
-     "location": "Budapest, XXII. kerület",
-     "seller": "Casoli",
-     "rating": "+772",
-     "key": "7859439:ryzen 3 2200g",
-     "title": "Ryzen 3 2200G",
-     "price": 6000,
-     "note": "Gyűjtőhirdetésből: Hibátlan - AMD Ryzen 3 2200G - Ryzen 5 1600X - Ryzen 7 1700 - AM4 foglalatba",
-     "firstSeen": "2026-12-21T07:03:21Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
