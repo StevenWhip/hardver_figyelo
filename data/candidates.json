@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-24T19:02:52Z",
+ "fetchedAt": "2026-12-24T22:51:26Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 85,
-   "expected": 85,
+   "scanned": 84,
+   "expected": 84,
    "items": [
     {
      "id": "7828631",
@@ -90,9 +90,23 @@
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 185,
-   "expected": 185,
+   "scanned": 183,
+   "expected": 183,
    "items": [
+    {
+     "id": "7864521",
+     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
+     "title": "Eladó AMD Ryzen 5 2400G cpu!",
+     "price": 9000,
+     "priceText": "9 000 Ft",
+     "seller": "cicamica",
+     "rating": "+6",
+     "location": "VII. kerület",
+     "posted": "2026-12-24T22:45",
+     "key": "7864521@2026-12-24T22:45",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7858164",
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
@@ -106,25 +120,6 @@
      "key": "7858164@2026-12-24T19:40",
      "status": "biztos",
      "reason": "Típus a címben"
-    },
-    {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+918",
-     "location": "V. kerület",
-     "posted": "2026-12-24T18:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
-     ]
     },
     {
      "id": "7505186",
@@ -146,6 +141,25 @@
       "AMD Ryzen 5 - 3400G 30600 ft",
       "AMD RYZEN 5 - 5500GT 66500 ft",
       "AMD RYZEN 7 - 5700G 81800 ft"
+     ]
+    },
+    {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+918",
+     "location": "V. kerület",
+     "posted": "2026-12-24T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
      ]
     },
     {
@@ -312,7 +326,7 @@
    ],
    "droppedBundles": [
     "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
-    "AM4 CPU, Hűtés, Rögzítő hátlap",
+    "AM4 CPU-K + KELLÉKEK",
     "Ryzen 3200g + Gyári hűtő",
     "ÚJ AMD Ryzen 7 5700G 8-Core 3.8GHz AM4 Box (100-100000263BOX) Processzor",
     "4 db ryzen proci + 1 félkonfig",

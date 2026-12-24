@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-24T19:03:05Z",
+ "builtAt": "2026-12-24T22:51:39Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-24T19:02:52Z",
-   "scanned": 85,
+   "checkedAt": "2026-12-24T22:51:26Z",
+   "scanned": 84,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -62,9 +62,19 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-24T19:02:52Z",
-   "scanned": 185,
+   "checkedAt": "2026-12-24T22:51:26Z",
+   "scanned": 183,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
+     "location": "VII. kerület",
+     "seller": "cicamica",
+     "rating": "+6",
+     "key": "7864521",
+     "title": "Eladó AMD Ryzen 5 2400G cpu!",
+     "price": 9000,
+     "firstSeen": "2026-12-24T22:51:26Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
      "location": "Helvécia, Kecskemét",
@@ -76,6 +86,17 @@
      "firstSeen": "2026-12-20T12:11:08Z",
      "prevPrice": 14000,
      "priceChangedAt": "2026-12-24T19:02:00Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+154",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17400,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -97,17 +118,6 @@
      "title": "Ryzen 5 PRO 3400G",
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+154",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17400,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
