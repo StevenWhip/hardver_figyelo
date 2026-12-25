@@ -1,11 +1,25 @@
 {
- "fetchedAt": "2026-12-25T19:01:53Z",
+ "fetchedAt": "2026-12-25T22:52:35Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
    "scanned": 76,
    "expected": 76,
    "items": [
+    {
+     "id": "7839626",
+     "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
+     "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
+     "price": 30000,
+     "priceText": "30 000 Ft",
+     "seller": "bazsa102381",
+     "rating": "+797",
+     "location": "Kiskunfélegyháza",
+     "posted": "2026-12-25T21:11",
+     "key": "7839626@2026-12-25T21:11",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7828631",
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -30,7 +44,7 @@
      "price": 39000,
      "priceText": "39 000 Ft",
      "seller": "TechDeFib",
-     "rating": "+83",
+     "rating": "+84",
      "location": "Kecskemét",
      "posted": "2026-12-24T23:54",
      "key": "7840924@2026-12-24T23:54",
@@ -64,23 +78,10 @@
      "key": "7860566@2026-12-24T08:36",
      "status": "biztos",
      "reason": "Típus a címben"
-    },
-    {
-     "id": "7839626",
-     "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
-     "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
-     "price": 30000,
-     "priceText": "30 000 Ft",
-     "seller": "bazsa102381",
-     "rating": "+795",
-     "location": "Kiskunfélegyháza",
-     "posted": "2026-12-18",
-     "key": "7839626@2026-12-18",
-     "status": "biztos",
-     "reason": "Típus a címben"
     }
    ],
    "droppedBundles": [
+    "AM4 félkonfig",
     "Félkonfig - Alaplap + proci + ramok",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "Asus ROG alaplap + Artic processzor hűtő",
@@ -90,28 +91,9 @@
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 188,
-   "expected": 188,
+   "scanned": 192,
+   "expected": 192,
    "items": [
-    {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+918",
-     "location": "V. kerület",
-     "posted": "2026-12-25T18:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
-     ]
-    },
     {
      "id": "7505186",
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
@@ -132,6 +114,25 @@
       "AMD Ryzen 5 - 3400G 30600 ft",
       "AMD RYZEN 5 - 5500GT 66500 ft",
       "AMD RYZEN 7 - 5700G 81800 ft"
+     ]
+    },
+    {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+918",
+     "location": "V. kerület",
+     "posted": "2026-12-25T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
      ]
     },
     {
@@ -325,6 +326,7 @@
     }
    ],
    "droppedBundles": [
+    "AM4 félkonfig",
     "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
     "Ryzen 3200g + Gyári hűtő",
     "AM4 CPU-K + KELLÉKEK",
