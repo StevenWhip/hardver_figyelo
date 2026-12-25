@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-25T07:02:05Z",
+ "fetchedAt": "2026-12-25T13:43:26Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 85,
-   "expected": 85,
+   "scanned": 80,
+   "expected": 80,
    "items": [
     {
      "id": "7828631",
@@ -81,17 +81,17 @@
     }
    ],
    "droppedBundles": [
+    "Félkonfig - Alaplap + proci + ramok",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "Asus ROG alaplap + Artic processzor hűtő",
-    "Félkonfig - Alaplap + proci + ramok",
     "Eladó msi alaplap",
     "ASROCK B-450M-HDV alaplap dobozosan"
    ]
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 184,
-   "expected": 184,
+   "scanned": 189,
+   "expected": 189,
    "items": [
     {
      "id": "7245138",
@@ -102,7 +102,7 @@
      "seller": "parlamentpc",
      "rating": "+918",
      "location": "V. kerület",
-     "posted": "2026-12-25T06:00",
+     "posted": "2026-12-25T12:00",
      "key": "7245138@99406a0e44",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
@@ -121,7 +121,7 @@
      "seller": "Dr. Speedzo",
      "rating": "+154",
      "location": "IV. kerület",
-     "posted": "2026-12-25T06:00",
+     "posted": "2026-12-25T12:00",
      "key": "7505186@00456e7858",
      "status": "ellenőrizni",
      "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
@@ -135,16 +135,16 @@
      ]
     },
     {
-     "id": "7864521",
-     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
-     "title": "Eladó AMD Ryzen 5 2400G cpu!",
-     "price": 9000,
-     "priceText": "9 000 Ft",
-     "seller": "cicamica",
-     "rating": "+6",
-     "location": "VII. kerület",
-     "posted": "2026-12-24T22:45",
-     "key": "7864521@2026-12-24T22:45",
+     "id": "7793994",
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "priceText": "7 000 Ft",
+     "seller": "Tibcso",
+     "rating": "+350",
+     "location": "Dunaföldvár",
+     "posted": "2026-12-25T12:00",
+     "key": "7793994@2026-12-25T12:00",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -157,22 +157,8 @@
      "seller": "nonobacsi",
      "rating": "+21",
      "location": "Helvécia, Kecskemét",
-     "posted": "2026-12-24T19:40",
-     "key": "7858164@2026-12-24T19:40",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7793994",
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "priceText": "7 000 Ft",
-     "seller": "Tibcso",
-     "rating": "+349",
-     "location": "Dunaföldvár",
-     "posted": "2026-12-24T12:00",
-     "key": "7793994@2026-12-24T12:00",
+     "posted": "2026-12-25T11:37",
+     "key": "7858164@2026-12-25T11:37",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -185,8 +171,22 @@
      "seller": "Christians",
      "rating": "+25",
      "location": "Tokodaltáró",
-     "posted": "2026-12-24T10:28",
-     "key": "7859871@2026-12-24T10:28",
+     "posted": "2026-12-25T10:11",
+     "key": "7859871@2026-12-25T10:11",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7864521",
+     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
+     "title": "Eladó AMD Ryzen 5 2400G cpu!",
+     "price": 9000,
+     "priceText": "9 000 Ft",
+     "seller": "cicamica",
+     "rating": "+6",
+     "location": "VII. kerület",
+     "posted": "2026-12-24T22:45",
+     "key": "7864521@2026-12-24T22:45",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -325,11 +325,11 @@
     }
    ],
    "droppedBundles": [
+    "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
+    "ÚJ AMD Ryzen 7 5700G 8-Core 3.8GHz AM4 Box (100-100000263BOX) Processzor",
     "Ryzen 3200g + Gyári hűtő",
     "AM4 hátlap/backplate + rögzítő csavarokkal",
-    "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
     "AM4 CPU-K + KELLÉKEK",
-    "ÚJ AMD Ryzen 7 5700G 8-Core 3.8GHz AM4 Box (100-100000263BOX) Processzor",
     "4 db ryzen proci + 1 félkonfig",
     "Amd ryzen 7",
     "Amd proceszor hűtővel"
