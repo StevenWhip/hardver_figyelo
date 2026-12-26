@@ -1,9 +1,9 @@
 {
- "builtAt": "2026-12-26T07:02:49Z",
+ "builtAt": "2026-12-26T15:03:27Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-26T07:02:19Z",
+   "checkedAt": "2026-12-26T15:02:44Z",
    "scanned": 78,
    "items": [
     {
@@ -62,9 +62,42 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-26T07:02:19Z",
-   "scanned": 192,
+   "checkedAt": "2026-12-26T15:02:44Z",
+   "scanned": 200,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
+     "location": "Budapest",
+     "seller": "feelmt",
+     "rating": "+57",
+     "key": "7866025",
+     "title": "AMD Athlon 200GE processzor AM4",
+     "price": 6990,
+     "firstSeen": "2026-12-26T15:02:44Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
+     "location": "Helvécia, Kecskemét",
+     "seller": "nonobacsi",
+     "rating": "+21",
+     "key": "7858164",
+     "title": "Ryzen 3 3200G OEM",
+     "price": 12000,
+     "firstSeen": "2026-12-20T12:11:08Z",
+     "prevPrice": 14000,
+     "priceChangedAt": "2026-12-24T19:02:00Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+154",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17400,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
      "location": "V. kerület",
@@ -88,39 +121,6 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+154",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17400,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
-     "location": "Helvécia, Kecskemét",
-     "seller": "nonobacsi",
-     "rating": "+21",
-     "key": "7858164",
-     "title": "Ryzen 3 3200G OEM",
-     "price": 12000,
-     "firstSeen": "2026-12-20T12:11:08Z",
-     "prevPrice": 14000,
-     "priceChangedAt": "2026-12-24T19:02:00Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
-     "location": "Debrecen, Vámospércs",
-     "seller": "Pianoboy",
-     "rating": "+188",
-     "key": "7847102",
-     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
-     "price": 5000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
      "location": "Dunaföldvár",
      "seller": "Tibcso",
@@ -131,6 +131,16 @@
      "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_ehyo/friss.html",
+     "location": "Szeged",
+     "seller": "Kunszabó",
+     "rating": "n.a.",
+     "key": "7865757",
+     "title": "AMD Ryzen 3 2200G",
+     "price": 5000,
+     "firstSeen": "2026-12-26T15:02:44Z"
+    },
+    {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
      "location": "Tokodaltáró",
      "seller": "Christians",
@@ -139,6 +149,16 @@
      "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
      "price": 5000,
      "firstSeen": "2026-12-21T15:13:43Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
+     "location": "Debrecen, Vámospércs",
+     "seller": "Pianoboy",
+     "rating": "+188",
+     "key": "7847102",
+     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
+     "price": 5000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
