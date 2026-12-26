@@ -143,8 +143,13 @@ def parse_list_page(html: str, now: datetime) -> tuple[list[dict], int | None]:
             }
         )
     # A lapozó legördülője a tartományokat sorolja fel ("201 - 202"):
-    # ebből derül ki, hány hirdetésnek kellene lennie összesen.
-    ranges = [int(m) for m in re.findall(r"\d+\s*-\s*(\d+)\s*<", html)]
+    # ebből derül ki, hány hirdetésnek kellene lennie összesen. Csak a lapozó
+    # elemeit nézzük, mert a címekben is van hasonló minta (pl. "A10-9700").
+    ranges = []
+    for el in soup.select(".nav-pager .dropdown-item"):
+        m = re.fullmatch(r"\d+\s*-\s*(\d+)", text(el))
+        if m:
+            ranges.append(int(m[1]))
     return ads, max(ranges) if ranges else None
 
 
