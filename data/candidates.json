@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-26T19:02:10Z",
+ "fetchedAt": "2026-12-26T21:48:08Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 77,
-   "expected": 77,
+   "scanned": 78,
+   "expected": 78,
    "items": [
     {
      "id": "7840924",
@@ -81,7 +81,6 @@
     }
    ],
    "droppedBundles": [
-    "AM4 félkonfig",
     "Félkonfig - Alaplap + proci + ramok",
     "AMD Ryzen 5 5600 + ASUS PRIME A520M-A II + 32GB Kingston HyperX Predator DDR4 AM4 Félkonfig",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
@@ -95,6 +94,53 @@
    "scanned": 202,
    "expected": 202,
    "items": [
+    {
+     "id": "7866025",
+     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
+     "title": "AMD Athlon 200GE processzor AM4",
+     "price": 6990,
+     "priceText": "6 990 Ft",
+     "seller": "feelmt",
+     "rating": "+57",
+     "location": "Budapest",
+     "posted": "2026-12-26T22:41",
+     "key": "7866025@2026-12-26T22:41",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7859871",
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
+     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
+     "price": 5000,
+     "priceText": "5 000 Ft",
+     "seller": "Christians",
+     "rating": "+25",
+     "location": "Tokodaltáró",
+     "posted": "2026-12-26T20:53",
+     "key": "7859871@2026-12-26T20:53",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+918",
+     "location": "V. kerület",
+     "posted": "2026-12-26T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
+     ]
+    },
     {
      "id": "7505186",
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
@@ -115,25 +161,6 @@
       "AMD Ryzen 5 - 3400G 30600 ft",
       "AMD RYZEN 5 - 5500GT 66500 ft",
       "AMD RYZEN 7 - 5700G 81800 ft"
-     ]
-    },
-    {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+918",
-     "location": "V. kerület",
-     "posted": "2026-12-26T18:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
      ]
     },
     {
@@ -165,20 +192,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7866025",
-     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
-     "title": "AMD Athlon 200GE processzor AM4",
-     "price": 6990,
-     "priceText": "6 990 Ft",
-     "seller": "feelmt",
-     "rating": "+57",
-     "location": "Budapest",
-     "posted": "2026-12-26T15:38",
-     "key": "7866025@2026-12-26T15:38",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7793994",
      "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
      "title": "Ryzen 5 2400G",
@@ -203,20 +216,6 @@
      "location": "Szeged",
      "posted": "2026-12-26T11:48",
      "key": "7865757@2026-12-26T11:48",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7859871",
-     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
-     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
-     "price": 5000,
-     "priceText": "5 000 Ft",
-     "seller": "Christians",
-     "rating": "+25",
-     "location": "Tokodaltáró",
-     "posted": "2026-12-26T09:56",
-     "key": "7859871@2026-12-26T09:56",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -374,7 +373,6 @@
     "AM4 hátlap/backplate + rögzítő csavarokkal",
     "ÚJ AMD Ryzen 7 5700G 8-Core 3.8GHz AM4 Box (100-100000263BOX) Processzor",
     "Ryzen 3200g + Gyári hűtő",
-    "AM4 félkonfig",
     "4 db ryzen proci + 1 félkonfig",
     "Amd proceszor hűtővel"
    ]
