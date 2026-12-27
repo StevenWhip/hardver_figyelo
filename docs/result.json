@@ -1,16 +1,16 @@
 {
- "builtAt": "2026-12-27T19:03:26Z",
+ "builtAt": "2026-12-27T22:14:56Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-27T19:02:52Z",
-   "scanned": 82,
+   "checkedAt": "2026-12-27T22:14:39Z",
+   "scanned": 80,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
      "location": "IV. kerület",
      "seller": "Dr. Speedzo",
-     "rating": "+159",
+     "rating": "+160",
      "key": "7828631:asrock a520m-itx/ac",
      "title": "ASRock A520M-ITX/AC",
      "price": 35900,
@@ -52,9 +52,19 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-27T19:02:52Z",
-   "scanned": 200,
+   "checkedAt": "2026-12-27T22:14:39Z",
+   "scanned": 202,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_cpu/friss.html",
+     "location": "Kiskunfélegyháza",
+     "seller": "paler",
+     "rating": "+57",
+     "key": "7824137",
+     "title": "AMD Ryzen 3 2200G CPU",
+     "price": 4500,
+     "firstSeen": "2026-12-18T09:33:03Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
      "location": "III. kerület",
@@ -101,7 +111,7 @@
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
      "location": "IV. kerület",
      "seller": "Dr. Speedzo",
-     "rating": "+159",
+     "rating": "+160",
      "key": "7505186:ryzen 3 pro 3200g (tray)",
      "title": "Ryzen 3 PRO 3200G (tray)",
      "price": 17400,
@@ -230,16 +240,6 @@
      "price": 10000,
      "note": "Gyűjtőhirdetésből: Amd Athlon 3000G Ryzen 3 1200 (5 db elérhető)",
      "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_cpu/friss.html",
-     "location": "Kiskunfélegyháza",
-     "seller": "paler",
-     "rating": "+57",
-     "key": "7824137",
-     "title": "AMD Ryzen 3 2200G CPU",
-     "price": 4500,
-     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_elado_5/friss.html",

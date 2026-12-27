@@ -1,10 +1,10 @@
 {
- "fetchedAt": "2026-12-27T19:02:52Z",
+ "fetchedAt": "2026-12-27T22:14:39Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 82,
-   "expected": 82,
+   "scanned": 80,
+   "expected": 80,
    "items": [
     {
      "id": "7828631",
@@ -13,7 +13,7 @@
      "price": 19800,
      "priceText": "19 800 Ft",
      "seller": "Dr. Speedzo",
-     "rating": "+159",
+     "rating": "+160",
      "location": "IV. kerület",
      "posted": "2026-12-27T16:00",
      "key": "7828631@0ac47067d9",
@@ -70,16 +70,29 @@
     "Félkonfig - Alaplap + proci + ramok",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "AMD Ryzen 5 5600 + ASUS PRIME A520M-A II + 32GB Kingston HyperX Predator DDR4 AM4 Félkonfig",
-    "Asus ROG alaplap + Artic processzor hűtő",
     "Eladó msi alaplap",
     "ASROCK B-450M-HDV alaplap dobozosan"
    ]
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 200,
-   "expected": 200,
+   "scanned": 202,
+   "expected": 202,
    "items": [
+    {
+     "id": "7824137",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_cpu/friss.html",
+     "title": "AMD Ryzen 3 2200G CPU",
+     "price": 4500,
+     "priceText": "4 500 Ft",
+     "seller": "paler",
+     "rating": "+57",
+     "location": "Kiskunfélegyháza",
+     "posted": "2026-12-27T21:42",
+     "key": "7824137@2026-12-27T21:42",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7867439",
      "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
@@ -134,7 +147,7 @@
      "price": 17400,
      "priceText": "17 400 Ft",
      "seller": "Dr. Speedzo",
-     "rating": "+159",
+     "rating": "+160",
      "location": "IV. kerület",
      "posted": "2026-12-27T18:00",
      "key": "7505186@00456e7858",
@@ -319,20 +332,6 @@
      "descriptionLines": [
       "Amd Athlon 3000G 5db 10000ft/db"
      ]
-    },
-    {
-     "id": "7824137",
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_cpu/friss.html",
-     "title": "AMD Ryzen 3 2200G CPU",
-     "price": 4500,
-     "priceText": "4 500 Ft",
-     "seller": "paler",
-     "rating": "+57",
-     "location": "Kiskunfélegyháza",
-     "posted": "2026-12-12",
-     "key": "7824137@2026-12-12",
-     "status": "biztos",
-     "reason": "Típus a címben"
     },
     {
      "id": "7844216",
