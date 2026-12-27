@@ -1,11 +1,22 @@
 {
- "builtAt": "2026-12-27T13:13:43Z",
+ "builtAt": "2026-12-27T19:03:26Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-27T13:13:09Z",
-   "scanned": 75,
+   "checkedAt": "2026-12-27T19:02:52Z",
+   "scanned": 82,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+159",
+     "key": "7828631:asrock a520m-itx/ac",
+     "title": "ASRock A520M-ITX/AC",
+     "price": 35900,
+     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
+     "firstSeen": "2026-12-18T10:01:14Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_x570_i_aorus_pro_wifi_am4_mini-itx_pcie_4/friss.html",
      "location": "Budapest, Debrecen",
@@ -17,21 +28,10 @@
      "firstSeen": "2026-12-21T19:01:54Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+158",
-     "key": "7828631:asrock a520m-itx/ac",
-     "title": "ASRock A520M-ITX/AC",
-     "price": 35900,
-     "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
-     "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
      "location": "Kecskemét",
      "seller": "TechDeFib",
-     "rating": "+84",
+     "rating": "+85",
      "key": "7840924",
      "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
      "price": 39000,
@@ -46,33 +46,33 @@
      "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
      "price": 30000,
      "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/gigabyte_b450i_aorus_pro_wifi_2/friss.html",
-     "location": "Budapest, Dunaharaszti",
-     "seller": "Sefter",
-     "rating": "+87",
-     "key": "7858115",
-     "title": "Gigabyte B450I Aorus Pro Wifi",
-     "price": 29000,
-     "firstSeen": "2026-12-20T12:11:08Z"
     }
    ],
    "pending": []
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-27T13:13:09Z",
-   "scanned": 199,
+   "checkedAt": "2026-12-27T19:02:52Z",
+   "scanned": 200,
    "items": [
     {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+350",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
+     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
+     "location": "III. kerület",
+     "seller": "zka79",
+     "rating": "+395 | -1",
+     "key": "7867439",
+     "title": "Ryzen 5 pro 2400G",
+     "price": 9000,
+     "firstSeen": "2026-12-27T19:02:52Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
+     "location": "Debrecen, Vámospércs",
+     "seller": "Pianoboy",
+     "rating": "+188",
+     "key": "7847102",
+     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
+     "price": 5000,
      "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
@@ -101,7 +101,7 @@
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
      "location": "IV. kerület",
      "seller": "Dr. Speedzo",
-     "rating": "+158",
+     "rating": "+159",
      "key": "7505186:ryzen 3 pro 3200g (tray)",
      "title": "Ryzen 3 PRO 3200G (tray)",
      "price": 17400,
@@ -119,6 +119,36 @@
      "firstSeen": "2026-12-20T12:11:08Z",
      "prevPrice": 12000,
      "priceChangedAt": "2026-12-27T07:02:01Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
+     "location": "III. kerület",
+     "seller": "proradeon",
+     "rating": "+237",
+     "key": "7867216",
+     "title": "AMD Ryzen 3 3200G",
+     "price": 8000,
+     "firstSeen": "2026-12-27T19:02:52Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_5_5600g_ys41/friss.html",
+     "location": "Budapest",
+     "seller": "jesais",
+     "rating": "+31",
+     "key": "7865518",
+     "title": "AMD Ryzen 5 3400G",
+     "price": 19900,
+     "firstSeen": "2026-12-26T19:02:10Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+350",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
@@ -141,18 +171,6 @@
      "firstSeen": "2026-12-26T15:02:44Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/ryzen_3_2200g_wzrm/friss.html",
-     "location": "Püspökladány",
-     "seller": "zed1983",
-     "rating": "+213",
-     "key": "7841815",
-     "title": "Ryzen 3 2200G",
-     "price": 3999,
-     "firstSeen": "2026-12-18T09:33:03Z",
-     "prevPrice": 4000,
-     "priceChangedAt": "2026-12-23T22:54:39Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_ehyo/friss.html",
      "location": "Szeged",
      "seller": "Kunszabó",
@@ -163,30 +181,10 @@
      "firstSeen": "2026-12-26T15:02:44Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_5_5600g_ys41/friss.html",
-     "location": "Budapest",
-     "seller": "jesais",
-     "rating": "+31",
-     "key": "7865518",
-     "title": "AMD Ryzen 5 3400G",
-     "price": 19900,
-     "firstSeen": "2026-12-26T19:02:10Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
-     "location": "Debrecen, Vámospércs",
-     "seller": "Pianoboy",
-     "rating": "+188",
-     "key": "7847102",
-     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
-     "price": 5000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
      "location": "VII. kerület",
      "seller": "cicamica",
-     "rating": "+6",
+     "rating": "+7",
      "key": "7864521",
      "title": "Eladó AMD Ryzen 5 2400G cpu!",
      "price": 9000,
