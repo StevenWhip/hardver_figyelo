@@ -1,11 +1,25 @@
 {
- "fetchedAt": "2026-12-28T19:03:04Z",
+ "fetchedAt": "2026-12-29T01:52:04Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
-   "scanned": 78,
-   "expected": 78,
+   "scanned": 75,
+   "expected": 75,
    "items": [
+    {
+     "id": "7840924",
+     "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
+     "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
+     "price": 39000,
+     "priceText": "39 000 Ft",
+     "seller": "TechDeFib",
+     "rating": "+85",
+     "location": "Kecskemét",
+     "posted": "2026-12-28T21:36",
+     "key": "7840924@2026-12-28T21:36",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7828631",
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -13,7 +27,7 @@
      "price": 19800,
      "priceText": "19 800 Ft",
      "seller": "Dr. Speedzo",
-     "rating": "+160",
+     "rating": "+161",
      "location": "IV. kerület",
      "posted": "2026-12-28T16:00",
      "key": "7828631@0ac47067d9",
@@ -38,20 +52,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7840924",
-     "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
-     "title": "Gigabyte B450 I AORUS PRO WIFI \"A Bingó\" (ITX, Dobozos, Mágneses Antenna)",
-     "price": 39000,
-     "priceText": "39 000 Ft",
-     "seller": "TechDeFib",
-     "rating": "+85",
-     "location": "Kecskemét",
-     "posted": "2026-12-26",
-     "key": "7840924@2026-12-26",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7839626",
      "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
      "title": "ASUS Prime A320I-K AM4 Mini-ITX alaplap",
@@ -67,8 +67,8 @@
     }
    ],
    "droppedBundles": [
-    "Félkonfig - Alaplap + proci + ramok",
     "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
+    "Félkonfig - Alaplap + proci + ramok",
     "AMD Ryzen 5 5600 + ASUS PRIME A520M-A II + 32GB Kingston HyperX Predator DDR4 AM4 Félkonfig",
     "Eladó msi alaplap",
     "ASROCK B-450M-HDV alaplap dobozosan"
@@ -80,20 +80,6 @@
    "expected": 196,
    "items": [
     {
-     "id": "7847102",
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_2200g_4_magos_cpu_elado_vega_8_grafika/friss.html",
-     "title": "AMD Ryzen 3 2200G 4 magos cpu eladó! Vega 8 grafikával.",
-     "price": 5000,
-     "priceText": "5 000 Ft",
-     "seller": "Pianoboy",
-     "rating": "+188",
-     "location": "Debrecen, Vámospércs",
-     "posted": "2026-12-28T19:24",
-     "key": "7847102@2026-12-28T19:24",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7858164",
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_oem_2/friss.html",
      "title": "AMD Ryzen 3 3200G OEM",
@@ -102,32 +88,38 @@
      "seller": "nonobacsi",
      "rating": "+22",
      "location": "Helvécia, Kecskemét",
-     "posted": "2026-12-28T19:15",
-     "key": "7858164@2026-12-28T19:15",
+     "posted": "2026-12-29T00:38",
+     "key": "7858164@2026-12-29T00:38",
      "status": "biztos",
      "reason": "Típus a címben"
     },
     {
-     "id": "7505186",
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "title": "AMD AM4-es Processzorok 12.15",
-     "price": 17400,
-     "priceText": "17 400 Ft",
-     "seller": "Dr. Speedzo",
-     "rating": "+160",
-     "location": "IV. kerület",
-     "posted": "2026-12-28T18:00",
-     "key": "7505186@00456e7858",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "AMD RYZEN 3 - 3200G PRO (TRAY) 17400 ft",
-      "AMD Ryzen 3 - 3200G 25100 ft",
-      "AMD RYZEN 5 - 3400G (TRAY) 25500 ft",
-      "AMD Ryzen 5 - 3400G 30600 ft",
-      "AMD RYZEN 5 - 5500GT 66500 ft",
-      "AMD RYZEN 7 - 5700G 81800 ft"
-     ]
+     "id": "7867216",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
+     "title": "AMD Ryzen 3 3200G",
+     "price": 8000,
+     "priceText": "8 000 Ft",
+     "seller": "proradeon",
+     "rating": "+237",
+     "location": "III. kerület",
+     "posted": "2026-12-28T23:15",
+     "key": "7867216@2026-12-28T23:15",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7867439",
+     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
+     "title": "Ryzen 5 pro 2400G",
+     "price": 9000,
+     "priceText": "9 000 Ft",
+     "seller": "zka79",
+     "rating": "+396 | -1",
+     "location": "III. kerület",
+     "posted": "2026-12-28T20:52",
+     "key": "7867439@2026-12-28T20:52",
+     "status": "biztos",
+     "reason": "Típus a címben"
     },
     {
      "id": "7245138",
@@ -149,25 +141,33 @@
      ]
     },
     {
-     "id": "7867216",
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
-     "title": "AMD Ryzen 3 3200G",
-     "price": 8000,
-     "priceText": "8 000 Ft",
-     "seller": "proradeon",
-     "rating": "+237",
-     "location": "III. kerület",
-     "posted": "2026-12-28T17:15",
-     "key": "7867216@2026-12-28T17:15",
-     "status": "biztos",
-     "reason": "Típus a címben"
+     "id": "7505186",
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "title": "AMD AM4-es Processzorok 12.15",
+     "price": 17400,
+     "priceText": "17 400 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+161",
+     "location": "IV. kerület",
+     "posted": "2026-12-28T18:00",
+     "key": "7505186@00456e7858",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "AMD RYZEN 3 - 3200G PRO (TRAY) 17400 ft",
+      "AMD Ryzen 3 - 3200G 25100 ft",
+      "AMD RYZEN 5 - 3400G (TRAY) 25500 ft",
+      "AMD Ryzen 5 - 3400G 30600 ft",
+      "AMD RYZEN 5 - 5500GT 66500 ft",
+      "AMD RYZEN 7 - 5700G 81800 ft"
+     ]
     },
     {
      "id": "7866025",
      "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
      "title": "AMD Athlon 200GE processzor AM4",
-     "price": 5990,
-     "priceText": "5 990 Ft",
+     "price": 4990,
+     "priceText": "4 990 Ft",
      "seller": "feelmt",
      "rating": "+57",
      "location": "Budapest",
@@ -237,20 +237,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7867439",
-     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
-     "title": "Ryzen 5 pro 2400G",
-     "price": 9000,
-     "priceText": "9 000 Ft",
-     "seller": "zka79",
-     "rating": "+395 | -1",
-     "location": "III. kerület",
-     "posted": "2026-12-27T18:44",
-     "key": "7867439@2026-12-27T18:44",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7859871",
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
      "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
@@ -259,8 +245,8 @@
      "seller": "Christians",
      "rating": "+27",
      "location": "Tokodaltáró",
-     "posted": "2026-12-27T09:11",
-     "key": "7859871@2026-12-27T09:11",
+     "posted": "2026-12-27",
+     "key": "7859871@2026-12-27",
      "status": "biztos",
      "reason": "Típus a címben"
     },
