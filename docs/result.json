@@ -1,9 +1,9 @@
 {
- "builtAt": "2026-12-30T23:24:12Z",
+ "builtAt": "2026-12-30T23:37:19Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-30T23:23:34Z",
+   "checkedAt": "2026-12-30T23:37:06Z",
    "scanned": 82,
    "items": [
     {
@@ -52,7 +52,7 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-30T23:23:34Z",
+   "checkedAt": "2026-12-30T23:37:06Z",
    "scanned": 191,
    "items": [
     {
@@ -139,16 +139,6 @@
      "firstSeen": "2026-12-27T19:02:52Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+351",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "firstSeen": "2026-12-18T09:33:03Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
      "location": "Budapest, Debrecen, Miskolc",
      "seller": "novashop",
@@ -169,6 +159,16 @@
      "price": 12000,
      "note": "Gyűjtőhirdetésből: Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
      "firstSeen": "2026-12-28T19:03:04Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+351",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
