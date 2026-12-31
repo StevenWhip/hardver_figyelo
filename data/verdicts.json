@@ -23,16 +23,6 @@
    }
   ]
  },
- "7505186@00456e7858": {
-  "decidedAt": "2026-12-18T10:00:50Z",
-  "title": "AMD AM4-es Processzorok 12.15",
-  "entries": [
-   {
-    "model": "Ryzen 3 PRO 3200G (tray)",
-    "price": 17400
-   }
-  ]
- },
  "7842564@ddbb741a15": {
   "decidedAt": "2026-12-18T10:00:50Z",
   "title": "Amd Athlon 3000G Ryzen 3 1200",
@@ -60,6 +50,16 @@
    {
     "model": "Ryzen 3 PRO 3200G",
     "price": 12000
+   }
+  ]
+ },
+ "7505186@127b4eac6d": {
+  "decidedAt": "2026-12-31T19:02:57Z",
+  "title": "AMD AM4-es Processzorok 12.31",
+  "entries": [
+   {
+    "model": "Ryzen 3 PRO 3200G (tray)",
+    "price": 17500
    }
   ]
  }
