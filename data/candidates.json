@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T19:03:10Z",
+ "fetchedAt": "2026-12-31T23:35:17Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
@@ -75,9 +75,23 @@
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 195,
-   "expected": 195,
+   "scanned": 196,
+   "expected": 196,
    "items": [
+    {
+     "id": "7866025",
+     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
+     "title": "AMD Athlon 200GE processzor AM4",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "feelmt",
+     "rating": "+60",
+     "location": "Budapest",
+     "posted": "2026-12-31T21:55",
+     "key": "7866025@2026-12-31T21:55",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7859871",
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
@@ -91,6 +105,24 @@
      "key": "7859871@2026-12-31T18:42",
      "status": "biztos",
      "reason": "Típus a címben"
+    },
+    {
+     "id": "7505186",
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "title": "AMD AM4-es Processzorok 12.31",
+     "price": 17500,
+     "priceText": "17 500 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+162",
+     "location": "IV. kerület",
+     "posted": "2026-12-31T18:00",
+     "key": "7505186@127b4eac6d",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "AMD RYZEN 3 - 3200G PRO (TRAY) 17500 ft",
+      "AMD Ryzen 3 - 3200G 25100 ft"
+     ]
     },
     {
      "id": "7245138",
@@ -109,24 +141,6 @@
       "Ryzen 3 3200G: 14990 Ft",
       "Ryzen 5 3400G: 20990 Ft",
       "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
-     ]
-    },
-    {
-     "id": "7505186",
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "title": "AMD AM4-es Processzorok 12.31",
-     "price": 17500,
-     "priceText": "17 500 Ft",
-     "seller": "Dr. Speedzo",
-     "rating": "+162",
-     "location": "IV. kerület",
-     "posted": "2026-12-31T18:00",
-     "key": "7505186@127b4eac6d",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "AMD RYZEN 3 - 3200G PRO (TRAY) 17500 ft",
-      "AMD Ryzen 3 - 3200G 25100 ft"
      ]
     },
     {
@@ -190,20 +204,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7866025",
-     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
-     "title": "AMD Athlon 200GE processzor AM4",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "feelmt",
-     "rating": "+60",
-     "location": "Budapest",
-     "posted": "2026-12-31T08:36",
-     "key": "7866025@2026-12-31T08:36",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7864521",
      "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
      "title": "Eladó AMD Ryzen 5 2400G cpu!",
@@ -212,8 +212,8 @@
      "seller": "cicamica",
      "rating": "+7",
      "location": "VII. kerület",
-     "posted": "2026-12-30T22:28",
-     "key": "7864521@2026-12-30T22:28",
+     "posted": "2026-12-30",
+     "key": "7864521@2026-12-30",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -226,8 +226,8 @@
      "seller": "zka79",
      "rating": "+397 | -1",
      "location": "III. kerület",
-     "posted": "2026-12-30T21:23",
-     "key": "7867439@2026-12-30T21:23",
+     "posted": "2026-12-30",
+     "key": "7867439@2026-12-30",
      "status": "biztos",
      "reason": "Típus a címben"
     },
@@ -240,8 +240,8 @@
      "seller": "Csepi95",
      "rating": "+156",
      "location": "Budapest, Dunaújváros",
-     "posted": "2026-12-30T15:39",
-     "key": "7871511@2026-12-30T15:39",
+     "posted": "2026-12-30",
+     "key": "7871511@2026-12-30",
      "status": "biztos",
      "reason": "Típus a címben"
     },

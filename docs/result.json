@@ -1,9 +1,9 @@
 {
- "builtAt": "2026-12-31T19:03:23Z",
+ "builtAt": "2026-12-31T23:35:37Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-31T19:03:10Z",
+   "checkedAt": "2026-12-31T23:35:17Z",
    "scanned": 85,
    "items": [
     {
@@ -52,9 +52,21 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-31T19:03:10Z",
-   "scanned": 195,
+   "checkedAt": "2026-12-31T23:35:17Z",
+   "scanned": 196,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
+     "location": "Budapest",
+     "seller": "feelmt",
+     "rating": "+60",
+     "key": "7866025",
+     "title": "AMD Athlon 200GE processzor AM4",
+     "price": 3990,
+     "firstSeen": "2026-12-26T15:02:44Z",
+     "prevPrice": 4990,
+     "priceChangedAt": "2026-12-30T23:23:34Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
      "location": "Tokodaltáró",
@@ -64,6 +76,17 @@
      "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
      "price": 5000,
      "firstSeen": "2026-12-21T15:13:43Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+162",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17500,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.31",
+     "firstSeen": "2026-12-31T19:03:10Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -86,17 +109,6 @@
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
      "firstSeen": "2026-12-18T10:01:14Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+162",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17500,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.31",
-     "firstSeen": "2026-12-31T19:03:10Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
@@ -149,18 +161,6 @@
      "title": "AMD Ryzen 3 2200G CPU",
      "price": 4500,
      "firstSeen": "2026-12-31T14:29:16Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
-     "location": "Budapest",
-     "seller": "feelmt",
-     "rating": "+60",
-     "key": "7866025",
-     "title": "AMD Athlon 200GE processzor AM4",
-     "price": 3990,
-     "firstSeen": "2026-12-26T15:02:44Z",
-     "prevPrice": 4990,
-     "priceChangedAt": "2026-12-30T23:23:34Z"
     },
     {
      "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
