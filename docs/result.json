@@ -1,10 +1,10 @@
 {
- "builtAt": "2026-12-30T23:37:19Z",
+ "builtAt": "2026-12-31T07:02:25Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-30T23:37:06Z",
-   "scanned": 82,
+   "checkedAt": "2026-12-31T07:02:01Z",
+   "scanned": 81,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -52,39 +52,9 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-30T23:37:06Z",
-   "scanned": 191,
+   "checkedAt": "2026-12-31T07:02:01Z",
+   "scanned": 190,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
-     "location": "Tokodaltáró",
-     "seller": "Christians",
-     "rating": "+27",
-     "key": "7859871",
-     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
-     "price": 5000,
-     "firstSeen": "2026-12-21T15:13:43Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
-     "location": "VII. kerület",
-     "seller": "cicamica",
-     "rating": "+7",
-     "key": "7864521",
-     "title": "Eladó AMD Ryzen 5 2400G cpu!",
-     "price": 9000,
-     "firstSeen": "2026-12-24T22:51:26Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
-     "location": "III. kerület",
-     "seller": "zka79",
-     "rating": "+397 | -1",
-     "key": "7867439",
-     "title": "Ryzen 5 pro 2400G",
-     "price": 9000,
-     "firstSeen": "2026-12-27T19:02:52Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
      "location": "IV. kerület",
@@ -119,6 +89,36 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
+     "location": "Tokodaltáró",
+     "seller": "Christians",
+     "rating": "+27",
+     "key": "7859871",
+     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
+     "price": 5000,
+     "firstSeen": "2026-12-21T15:13:43Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
+     "location": "VII. kerület",
+     "seller": "cicamica",
+     "rating": "+7",
+     "key": "7864521",
+     "title": "Eladó AMD Ryzen 5 2400G cpu!",
+     "price": 9000,
+     "firstSeen": "2026-12-24T22:51:26Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
+     "location": "III. kerület",
+     "seller": "zka79",
+     "rating": "+397 | -1",
+     "key": "7867439",
+     "title": "Ryzen 5 pro 2400G",
+     "price": 9000,
+     "firstSeen": "2026-12-27T19:02:52Z"
+    },
+    {
      "url": "https://hardverapro.hu/apro/amd_athlon_3000g_jfwp/friss.html",
      "location": "Budapest, Dunaújváros",
      "seller": "Csepi95",
@@ -137,6 +137,16 @@
      "title": "AMD Ryzen 3 3200G",
      "price": 8000,
      "firstSeen": "2026-12-27T19:02:52Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
+     "location": "Dunaföldvár",
+     "seller": "Tibcso",
+     "rating": "+351",
+     "key": "7793994",
+     "title": "Ryzen 5 2400G",
+     "price": 7000,
+     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
@@ -159,16 +169,6 @@
      "price": 12000,
      "note": "Gyűjtőhirdetésből: Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
      "firstSeen": "2026-12-28T19:03:04Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
-     "location": "Dunaföldvár",
-     "seller": "Tibcso",
-     "rating": "+351",
-     "key": "7793994",
-     "title": "Ryzen 5 2400G",
-     "price": 7000,
-     "firstSeen": "2026-12-18T09:33:03Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
