@@ -1,21 +1,11 @@
 {
- "builtAt": "2026-12-31T14:29:57Z",
+ "builtAt": "2026-12-31T19:02:38Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-31T14:29:16Z",
-   "scanned": 84,
+   "checkedAt": "2026-12-31T19:01:59Z",
+   "scanned": 85,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/gigabyte_x570_i_aorus_pro_wifi_am4_mini-itx_pcie_4/friss.html",
-     "location": "Budapest, Debrecen",
-     "seller": "yepy",
-     "rating": "+69",
-     "key": "7860566",
-     "title": "Gigabyte X570 I AORUS PRO WIFI (AM4, Mini-ITX, PCIe 4.0, Wi-Fi 6)",
-     "price": 59990,
-     "firstSeen": "2026-12-21T19:01:54Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
      "location": "IV. kerület",
@@ -26,6 +16,16 @@
      "price": 35900,
      "note": "Gyűjtőhirdetésből: AM4-es alaplapok 12.15",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/gigabyte_x570_i_aorus_pro_wifi_am4_mini-itx_pcie_4/friss.html",
+     "location": "Budapest, Debrecen",
+     "seller": "yepy",
+     "rating": "+69",
+     "key": "7860566",
+     "title": "Gigabyte X570 I AORUS PRO WIFI (AM4, Mini-ITX, PCIe 4.0, Wi-Fi 6)",
+     "price": 59990,
+     "firstSeen": "2026-12-21T19:01:54Z"
     },
     {
      "url": "https://hardverapro.hu/apro/gigabyte_b450_i_aorus_pro_wifi_a_bingo_itx_dobozos_2/friss.html",
@@ -52,9 +52,19 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2026-12-31T14:29:16Z",
-   "scanned": 194,
+   "checkedAt": "2026-12-31T19:01:59Z",
+   "scanned": 195,
    "items": [
+    {
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
+     "location": "Tokodaltáró",
+     "seller": "Christians",
+     "rating": "+29",
+     "key": "7859871",
+     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
+     "price": 5000,
+     "firstSeen": "2026-12-21T15:13:43Z"
+    },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
      "location": "V. kerület",
@@ -76,6 +86,16 @@
      "price": 17990,
      "note": "Gyűjtőhirdetésből: s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
      "firstSeen": "2026-12-18T10:01:14Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
+     "location": "III. kerület",
+     "seller": "proradeon",
+     "rating": "+237",
+     "key": "7867216",
+     "title": "AMD Ryzen 3 3200G",
+     "price": 8000,
+     "firstSeen": "2026-12-27T19:02:52Z"
     },
     {
      "url": "https://hardverapro.hu/apro/ryzen_5_2400g_bmvd/friss.html",
@@ -120,16 +140,6 @@
      "firstSeen": "2026-12-31T14:29:16Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
-     "location": "III. kerület",
-     "seller": "proradeon",
-     "rating": "+237",
-     "key": "7867216",
-     "title": "AMD Ryzen 3 3200G",
-     "price": 8000,
-     "firstSeen": "2026-12-27T19:02:52Z"
-    },
-    {
      "url": "https://hardverapro.hu/apro/amd_athlon_200ge_processzor_am4/friss.html",
      "location": "Budapest",
      "seller": "feelmt",
@@ -140,16 +150,6 @@
      "firstSeen": "2026-12-26T15:02:44Z",
      "prevPrice": 4990,
      "priceChangedAt": "2026-12-30T23:23:34Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
-     "location": "Tokodaltáró",
-     "seller": "Christians",
-     "rating": "+27",
-     "key": "7859871",
-     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
-     "price": 5000,
-     "firstSeen": "2026-12-21T15:13:43Z"
     },
     {
      "url": "https://hardverapro.hu/apro/elado_amd_ryzen_5_2400g_cpu_2/friss.html",
