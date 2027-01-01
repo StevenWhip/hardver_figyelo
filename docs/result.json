@@ -1,9 +1,9 @@
 {
- "builtAt": "2027-01-01T19:02:38Z",
+ "builtAt": "2027-01-01T19:03:20Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2027-01-01T19:02:04Z",
+   "checkedAt": "2027-01-01T19:03:07Z",
    "scanned": 87,
    "items": [
     {
@@ -52,7 +52,7 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2027-01-01T19:02:04Z",
+   "checkedAt": "2027-01-01T19:03:07Z",
    "scanned": 193,
    "items": [
     {
@@ -264,12 +264,7 @@
      "firstSeen": "2026-12-18T09:33:03Z"
     }
    ],
-   "pending": [
-    {
-     "title": "Ryzen 9 3900X 12-Core 3.8GHz AM4 // Ryzen 7 PRO 4750G 8-Core 3.6GHz AM4 használt procik eladók!",
-     "url": "https://hardverapro.hu/apro/ryzen_9_3900x_12-core_3_8ghz_am4_ryzen_7_pro_4750g/friss.html"
-    }
-   ]
+   "pending": []
   }
  }
 }
