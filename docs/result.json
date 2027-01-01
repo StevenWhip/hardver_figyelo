@@ -1,10 +1,10 @@
 {
- "builtAt": "2027-01-01T19:03:20Z",
+ "builtAt": "2027-01-01T23:35:29Z",
  "lists": {
   "alaplap": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2027-01-01T19:03:07Z",
-   "scanned": 87,
+   "checkedAt": "2027-01-01T23:35:14Z",
+   "scanned": 86,
    "items": [
     {
      "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
@@ -52,19 +52,9 @@
   },
   "proci": {
    "startedAt": "2026-12-18T09:33:03Z",
-   "checkedAt": "2027-01-01T19:03:07Z",
-   "scanned": 193,
+   "checkedAt": "2027-01-01T23:35:14Z",
+   "scanned": 194,
    "items": [
-    {
-     "url": "https://hardverapro.hu/apro/amd_ryzen_5_3400g_processzor_gyari_hutojevel/friss.html",
-     "location": "Veresegyház",
-     "seller": "laspring",
-     "rating": "+3",
-     "key": "7874010",
-     "title": "AMD Ryzen 5 3400G processzor gyári hűtőjével",
-     "price": 20000,
-     "firstSeen": "2027-01-01T19:02:04Z"
-    },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
      "location": "III. kerület",
@@ -76,15 +66,34 @@
      "firstSeen": "2026-12-27T19:02:52Z"
     },
     {
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "location": "IV. kerület",
-     "seller": "Dr. Speedzo",
-     "rating": "+162",
-     "key": "7505186:ryzen 3 pro 3200g (tray)",
-     "title": "Ryzen 3 PRO 3200G (tray)",
-     "price": 17500,
-     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.31",
-     "firstSeen": "2026-12-31T19:03:10Z"
+     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
+     "location": "III. kerület",
+     "seller": "zka79",
+     "rating": "+397 | -1",
+     "key": "7867439",
+     "title": "Ryzen 5 pro 2400G",
+     "price": 9000,
+     "firstSeen": "2026-12-27T19:02:52Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
+     "location": "Tokodaltáró",
+     "seller": "Christians",
+     "rating": "+29",
+     "key": "7859871",
+     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
+     "price": 5000,
+     "firstSeen": "2026-12-21T15:13:43Z"
+    },
+    {
+     "url": "https://hardverapro.hu/apro/amd_ryzen_5_3400g_processzor_gyari_hutojevel/friss.html",
+     "location": "Veresegyház",
+     "seller": "laspring",
+     "rating": "+3",
+     "key": "7874010",
+     "title": "AMD Ryzen 5 3400G processzor gyári hűtőjével",
+     "price": 20000,
+     "firstSeen": "2027-01-01T19:02:04Z"
     },
     {
      "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
@@ -109,6 +118,17 @@
      "firstSeen": "2026-12-18T10:01:14Z"
     },
     {
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "location": "IV. kerület",
+     "seller": "Dr. Speedzo",
+     "rating": "+162",
+     "key": "7505186:ryzen 3 pro 3200g (tray)",
+     "title": "Ryzen 3 PRO 3200G (tray)",
+     "price": 17500,
+     "note": "Gyűjtőhirdetésből: AMD AM4-es Processzorok 12.31",
+     "firstSeen": "2026-12-31T19:03:10Z"
+    },
+    {
      "url": "https://hardverapro.hu/apro/amd_ryzen_5_2400g_oem/friss.html",
      "location": "Békéscsaba, Gyula, Sarkad",
      "seller": "skilleeer",
@@ -127,26 +147,6 @@
      "title": "Ryzen 3 3200g tálcás",
      "price": 8000,
      "firstSeen": "2027-01-01T14:55:48Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/amd_athlon_3000g_2-core_3_5ghz_am4_3/friss.html",
-     "location": "Tokodaltáró",
-     "seller": "Christians",
-     "rating": "+29",
-     "key": "7859871",
-     "title": "AMD Athlon 3000G 2-Core 3.5GHz AM4",
-     "price": 5000,
-     "firstSeen": "2026-12-21T15:13:43Z"
-    },
-    {
-     "url": "https://hardverapro.hu/apro/ryzen_5_pro_2400g/friss.html",
-     "location": "III. kerület",
-     "seller": "zka79",
-     "rating": "+397 | -1",
-     "key": "7867439",
-     "title": "Ryzen 5 pro 2400G",
-     "price": 9000,
-     "firstSeen": "2026-12-27T19:02:52Z"
     },
     {
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
