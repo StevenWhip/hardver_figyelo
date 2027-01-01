@@ -1,11 +1,28 @@
 {
- "fetchedAt": "2027-01-01T14:55:48Z",
+ "fetchedAt": "2027-01-01T19:02:04Z",
  "lists": {
   "alaplap": {
    "url": "https://hardverapro.hu/aprok/hardver/alaplap/amd/socket_am4/index.html",
    "scanned": 87,
    "expected": 87,
    "items": [
+    {
+     "id": "7828631",
+     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
+     "title": "AM4-es alaplapok 12.15",
+     "price": 19800,
+     "priceText": "19 800 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+162",
+     "location": "IV. kerület",
+     "posted": "2027-01-01T16:00",
+     "key": "7828631@0ac47067d9",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Asrock A520M-ITX/AC 35900 ft"
+     ]
+    },
     {
      "id": "7839626",
      "url": "https://hardverapro.hu/apro/asus_prime_a320i-k_am4_mini-itx_alaplap/friss.html",
@@ -19,23 +36,6 @@
      "key": "7839626@2027-01-01T09:51",
      "status": "biztos",
      "reason": "Típus a címben"
-    },
-    {
-     "id": "7828631",
-     "url": "https://hardverapro.hu/apro/am4-es_alaplapok_2/friss.html",
-     "title": "AM4-es alaplapok 12.15",
-     "price": 19800,
-     "priceText": "19 800 Ft",
-     "seller": "Dr. Speedzo",
-     "rating": "+162",
-     "location": "IV. kerület",
-     "posted": "2027-01-01T08:00",
-     "key": "7828631@0ac47067d9",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Asrock A520M-ITX/AC 35900 ft"
-     ]
     },
     {
      "id": "7860566",
@@ -67,17 +67,114 @@
     }
    ],
    "droppedBundles": [
+    "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "Félkonfig - Alaplap + proci + ramok",
     "ASUS ROG STRIX X570-F Gaming alaplapok, hibátlan, tesztelt",
-    "AM4 alaplapra fém vagy műanyag hátlap + lefogató CPU hűtőhöz",
     "Eladó msi alaplap"
    ]
   },
   "proci": {
    "url": "https://hardverapro.hu/aprok/hardver/processzor/amd/socket_am4/index.html",
-   "scanned": 195,
-   "expected": 195,
+   "scanned": 193,
+   "expected": 193,
    "items": [
+    {
+     "id": "7874010",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_5_3400g_processzor_gyari_hutojevel/friss.html",
+     "title": "AMD Ryzen 5 3400G processzor gyári hűtőjével",
+     "price": 20000,
+     "priceText": "20 000 Ft",
+     "seller": "laspring",
+     "rating": "+3",
+     "location": "Veresegyház",
+     "posted": "2027-01-01T19:56",
+     "key": "7874010@2027-01-01T19:56",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7873990",
+     "url": "https://hardverapro.hu/apro/ryzen_9_3900x_12-core_3_8ghz_am4_ryzen_7_pro_4750g/friss.html",
+     "title": "Ryzen 9 3900X 12-Core 3.8GHz AM4 // Ryzen 7 PRO 4750G 8-Core 3.6GHz AM4 használt procik eladók!",
+     "price": 45000,
+     "priceText": "45 000 Ft",
+     "seller": "isti0928",
+     "rating": "+1469",
+     "location": "Kecskemét",
+     "posted": "2027-01-01T19:40",
+     "key": "7873990@f64b0c61c8",
+     "status": "ellenőrizni",
+     "reason": "Több termék a címben, az ár a leírásból derül ki",
+     "descriptionLines": [
+      "1db. AMD Ryzen 7 PRO 4750G 8-Core 3.6GHz AM4",
+      "[link]"
+     ]
+    },
+    {
+     "id": "7867216",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
+     "title": "AMD Ryzen 3 3200G",
+     "price": 8000,
+     "priceText": "8 000 Ft",
+     "seller": "proradeon",
+     "rating": "+237",
+     "location": "III. kerület",
+     "posted": "2027-01-01T18:57",
+     "key": "7867216@2027-01-01T18:57",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
+    {
+     "id": "7505186",
+     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
+     "title": "AMD AM4-es Processzorok 12.31",
+     "price": 17500,
+     "priceText": "17 500 Ft",
+     "seller": "Dr. Speedzo",
+     "rating": "+162",
+     "location": "IV. kerület",
+     "posted": "2027-01-01T18:00",
+     "key": "7505186@127b4eac6d",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "AMD RYZEN 3 - 3200G PRO (TRAY) 17500 ft",
+      "AMD Ryzen 3 - 3200G 25100 ft"
+     ]
+    },
+    {
+     "id": "7245138",
+     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
+     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
+     "price": 3990,
+     "priceText": "3 990 Ft",
+     "seller": "parlamentpc",
+     "rating": "+921",
+     "location": "V. kerület",
+     "posted": "2027-01-01T18:00",
+     "key": "7245138@99406a0e44",
+     "status": "ellenőrizni",
+     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
+     "descriptionLines": [
+      "Ryzen 3 3200G: 14990 Ft",
+      "Ryzen 5 3400G: 20990 Ft",
+      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
+     ]
+    },
+    {
+     "id": "7859358",
+     "url": "https://hardverapro.hu/apro/amd_ryzen_5_2400g_oem/friss.html",
+     "title": "AMD Ryzen 5 2400G OEM",
+     "price": 8000,
+     "priceText": "8 000 Ft",
+     "seller": "skilleeer",
+     "rating": "+195",
+     "location": "Békéscsaba, Gyula, Sarkad",
+     "posted": "2027-01-01T17:13",
+     "key": "7859358@2027-01-01T17:13",
+     "status": "biztos",
+     "reason": "Típus a címben"
+    },
     {
      "id": "7873593",
      "url": "https://hardverapro.hu/apro/ryzen_3_3200g_talcas/friss.html",
@@ -121,38 +218,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7867216",
-     "url": "https://hardverapro.hu/apro/amd_ryzen_3_3200g_rtot/friss.html",
-     "title": "AMD Ryzen 3 3200G",
-     "price": 8000,
-     "priceText": "8 000 Ft",
-     "seller": "proradeon",
-     "rating": "+237",
-     "location": "III. kerület",
-     "posted": "2027-01-01T12:57",
-     "key": "7867216@2027-01-01T12:57",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
-     "id": "7505186",
-     "url": "https://hardverapro.hu/apro/amd_am4-es_processzorok/friss.html",
-     "title": "AMD AM4-es Processzorok 12.31",
-     "price": 17500,
-     "priceText": "17 500 Ft",
-     "seller": "Dr. Speedzo",
-     "rating": "+162",
-     "location": "IV. kerület",
-     "posted": "2027-01-01T12:00",
-     "key": "7505186@127b4eac6d",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "AMD RYZEN 3 - 3200G PRO (TRAY) 17500 ft",
-      "AMD Ryzen 3 - 3200G 25100 ft"
-     ]
-    },
-    {
      "id": "6717078",
      "url": "https://hardverapro.hu/apro/amd_ryzen_3_processzorok/friss.html",
      "title": "Amd Ryzen Processzorok 5600/5700/5800/7600/9600/7800X3d AM4/AM5",
@@ -168,25 +233,6 @@
      "descriptionLines": [
       "AMD Athlon 3000G - 10.000Ft",
       "Amd Ryzen 3 Pro 3200G - 12.000Ft"
-     ]
-    },
-    {
-     "id": "7245138",
-     "url": "https://hardverapro.hu/apro/s754_s939_am2_am2_am3_am3_am4_fm1_fm2_alaplap_cpu/friss.html",
-     "title": "s754, s939, AM2, AM2+, AM3, AM3+, AM4, AM5, FM1, FM2 alaplap, CPU akciÓÓÓ",
-     "price": 3990,
-     "priceText": "3 990 Ft",
-     "seller": "parlamentpc",
-     "rating": "+920",
-     "location": "V. kerület",
-     "posted": "2027-01-01T12:00",
-     "key": "7245138@99406a0e44",
-     "status": "ellenőrizni",
-     "reason": "Gyűjtőhirdetés vagy típus nélküli cím",
-     "descriptionLines": [
-      "Ryzen 3 3200G: 14990 Ft",
-      "Ryzen 5 3400G: 20990 Ft",
-      "Ryzen 5 PRO 3400G 17990 Ft AKCIÓÓÓ"
      ]
     },
     {
@@ -260,20 +306,6 @@
      "reason": "Típus a címben"
     },
     {
-     "id": "7859358",
-     "url": "https://hardverapro.hu/apro/amd_ryzen_5_2400g_oem/friss.html",
-     "title": "AMD Ryzen 5 2400G OEM",
-     "price": 8000,
-     "priceText": "8 000 Ft",
-     "seller": "skilleeer",
-     "rating": "+195",
-     "location": "Békéscsaba, Gyula, Sarkad",
-     "posted": "2026-12-21",
-     "key": "7859358@2026-12-21",
-     "status": "biztos",
-     "reason": "Típus a címben"
-    },
-    {
      "id": "7859762",
      "url": "https://hardverapro.hu/apro/amd_ryzen3_3200g_3/friss.html",
      "title": "AMD RYZEN3 3200G",
@@ -339,7 +371,7 @@
      "price": 22000,
      "priceText": "22 000 Ft",
      "seller": "burtione",
-     "rating": "+300",
+     "rating": "+301",
      "location": "Baja",
      "posted": "2026-12-10",
      "key": "7838908@ea278fc876",
@@ -352,8 +384,8 @@
     }
    ],
    "droppedBundles": [
-    "AM4 CPU-K + KELLÉKEK",
     "AM4 Processzor láb javítás TÖRÖTT láb CSERE Ryzen",
+    "AM4 CPU-K + KELLÉKEK",
     "AMD Ryzen 9 3950X Processzorok AM4, hibátlan, tesztelt",
     "Ryzen 3200g + Gyári hűtő",
     "AMD Ryzen 5 3400G + hűtő",
